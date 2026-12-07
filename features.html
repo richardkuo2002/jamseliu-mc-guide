@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>玩法總覽｜賈馬士柳 Minecraft 伺服器</title>
+<meta name="description" content="賈馬士柳裝了哪些插件與資料包，每一項是什麼、怎麼玩、手機版能不能用。">
+<link rel="icon" href="static/img/server-icon.png">
+<link rel="stylesheet" href="static/style.css">
+<script src="static/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到內容</a>
+<header class="top">
+  <a class="brand" href="index.html"><img src="static/img/server-icon.png" alt="" width="32" height="32"><span>賈馬士柳</span></a>
+  <button class="menu-btn" aria-expanded="false" aria-controls="nav">選單</button>
+  <nav id="nav" class="nav"><a href="index.html">首頁</a><a href="join.html">加入教學</a><a href="rules.html">新手須知</a><a href="commands.html">常用指令</a><a href="features.html" aria-current="page">玩法總覽</a><a href="bosses.html">Boss 攻略</a><a href="recipes.html">合成與料理</a><a href="resourcepacks.html">資源包</a><a href="changelog.html">更新紀錄</a></nav>
+</header>
+<main id="main" class="wide">
+<h1>玩法總覽</h1>
+
+<p>伺服器目前有 27 個插件和 35 個資料包，下面整理成玩家看得懂的樣子（管理用、純翻譯的不列）。點「怎麼玩」展開說明，也可以直接搜尋。</p><div class="filter"><input type="search" id="q" placeholder="搜尋，例如：釣魚、蹲下、Boss" aria-label="搜尋玩法"><div class="chips" role="group" aria-label="分類"><button class="chip" aria-pressed="true" data-cat="">全部</button><button class="chip" aria-pressed="false" data-cat="life">生活便利</button><button class="chip" aria-pressed="false" data-cat="skills">技能與戰鬥</button><button class="chip" aria-pressed="false" data-cat="boss">Boss 與怪物</button><button class="chip" aria-pressed="false" data-cat="food">料理與釣魚</button><button class="chip" aria-pressed="false" data-cat="explore">探索與建築</button><button class="chip" aria-pressed="false" data-cat="achieve">成就與紀錄</button><button class="chip" aria-pressed="false" data-cat="join">連線與相容</button></div></div><section class="cat" data-cat="life"><h2 id="life">生活便利</h2><div class="cards"><article class="card" id="essentials" data-cat="life" data-search="常用指令（essentials） 設家、回家、請求傳送、回到死亡地點、私訊、寄信……日常用得到的指令都在這裡。 home tpa back 指令 essentials">
+  <header><h3>常用指令（Essentials）</h3><span class="tag">插件</span><span class="ver">v2.22.1-dev</span></header>
+  <p class="sum">設家、回家、請求傳送、回到死亡地點、私訊、寄信……日常用得到的指令都在這裡。</p>
+  <p class="bedrock ok">手機版：可以</p>
+  <details><summary>怎麼玩</summary><p>完整清單請看「<a href="commands.html">常用指令</a>」。最常用的幾個：</p>
+<ul><li><code>/sethome 名字</code>、<code>/home 名字</code>：每人可以設 3 個家</li><li><code>/tpa 玩家</code>：請求傳送到朋友身邊</li><li><code>/back</code>：回到上一個位置，死掉之後也能用</li><li><code>/spawn</code>：回出生點</li></ul></details>
+  
+</article><article class="card" id="veinminer" data-cat="life" data-search="連鎖挖礦、連鎖砍樹 **蹲下**挖礦會一次挖掉整條相連的礦脈；蹲下拿斧頭砍樹會整棵倒。 veinminer 連鎖 挖礦 砍樹 蹲下">
+  <header><h3>連鎖挖礦、連鎖砍樹</h3><span class="tag">插件</span><span class="ver">v2.14.1</span></header>
+  <p class="sum"><strong>蹲下</strong>挖礦會一次挖掉整條相連的礦脈；蹲下拿斧頭砍樹會整棵倒。</p>
+  <p class="bedrock ok">手機版：可以</p>
+  <details><summary>怎麼玩</summary><ul><li>一定要<strong>蹲下</strong>才會連鎖，不蹲就是普通挖法（避免不小心挖壞東西）。</li><li>礦石要用鎬子、原木要用斧頭；工具不對不會連鎖。</li><li>一次最多 100 格，工具耐久照算，記得別把好鎬子挖壞。</li><li>想要連鎖挖泥土或石頭，可以用 AuraSkills 的挖掘、挖礦法力技能。</li></ul></details>
+  <p class="more"><a href="https://modrinth.com/plugin/veinminer" target="_blank" rel="noopener">官方頁面 ↗</a></p>
+</article><article class="card" id="chestsort" data-cat="life" data-search="箱子一鍵整理 打開箱子、木桶或界伏盒，在**空格**上快速點兩下，裡面的東西就會自動排好。 整理 箱子 背包 sort">
+  <header><h3>箱子一鍵整理</h3><span class="tag">插件</span><span class="ver">v1.3</span></header>
+  <p class="sum">打開箱子、木桶或界伏盒，在<strong>空格</strong>上快速點兩下，裡面的東西就會自動排好。</p>
+  <p class="bedrock part">手機版：部分（手機上點兩下空格比較難操作）</p>
+  <details><summary>怎麼玩</summary><ul><li>在箱子、木桶、界伏盒的空格上<strong>快速點兩下</strong>（半秒內）就整理那個箱子。</li><li>在自己背包的上面三排空格點兩下，會整理背包（快捷列不動）。</li><li>創造模式不會整理。</li></ul></details>
+  
+</article><article class="card" id="graves" data-cat="life" data-search="死亡墳墓 死掉的時候，身上的東西會收進墳墓，不會散一地或消失。回去打開墳墓就能拿回來。 墳墓 死亡 graves 掉落">
+  <header><h3>死亡墳墓</h3><span class="tag">插件</span><span class="ver">v2026.4.9.3</span></header>
+  <p class="sum">死掉的時候，身上的東西會收進墳墓，不會散一地或消失。回去打開墳墓就能拿回來。</p>
+  <p class="bedrock ok">手機版：可以</p>
+  <details><summary>怎麼玩</summary><ul><li>重生後拿到一個指向墳墓的指南針（5 分鐘）。</li><li>輸入 <code>/back</code> 可以直接傳回死亡地點；<code>/graves</code> 可以看自己所有墳墓。</li><li>墳墓大約會保留 <strong>3 小時</strong>，超過會消失，盡快回去拿。</li><li>墳墓沒有上鎖，朋友也打得開，可以請朋友幫忙撿。</li></ul></details>
+  <p class="more"><a href="https://modrinth.com/plugin/gravesx" target="_blank" rel="noopener">官方頁面 ↗</a></p>
+</article><article class="card" id="harvestmaster" data-cat="life" data-search="右鍵收成 對成熟的作物按右鍵就會收成，還會自動種回去，不用一格一格補種。 收成 種田 補種 小麥">
+  <header><h3>右鍵收成</h3><span class="tag">插件</span><span class="ver">v1.0.7</span></header>
+  <p class="sum">對成熟的作物按右鍵就會收成，還會自動種回去，不用一格一格補種。</p>
+  <p class="bedrock ok">手機版：可以</p>
+  <details><summary>怎麼玩</summary><ul><li>支援小麥、胡蘿蔔、馬鈴薯、甜菜根、地獄疙瘩。</li><li>不需要特別的工具，空手也行。</li><li>想一次收一大片：用 PepeForge 的鐮刀，或 AuraSkills 農耕的法力技能。</li></ul></details>
+  
+</article><article class="card" id="openshulk" data-cat="life" data-search="界伏盒直接開 手上拿著界伏盒按右鍵就能打開，不用先放到地上。 界伏盒 shulker">
+  <header><h3>界伏盒直接開</h3><span class="tag">插件</span><span class="ver">v1.2.0</span></header>
+  <p class="sum">手上拿著界伏盒按右鍵就能打開，不用先放到地上。</p>
+  <p class="bedrock ok">手機版：可以</p>
+  
+  
+</article><article class="card" id="doubledoors" data-cat="life" data-search="雙開門一起開 開一扇門，旁邊對稱的門、活板門、柵欄門會一起打開，紅石開門也一樣。 門 雙開門">
+  <header><h3>雙開門一起開</h3><span class="tag">插件</span><span class="ver">v1.6</span></header>
+  <p class="sum">開一扇門，旁邊對稱的門、活板門、柵欄門會一起打開，紅石開門也一樣。</p>
+  <p class="bedrock ok">手機版：可以</p>
+  
+  
+</article><article class="card" id="armorstand" data-cat="life" data-search="盔甲座擺姿勢 拿**打火石**就能調整盔甲座的姿勢、角度和位置，不用打指令。 盔甲座 armor stand 打火石 擺設">
+  <header><h3>盔甲座擺姿勢</h3><span class="tag">插件</span><span class="ver">v26.3-52.1</span></header>
+  <p class="sum">拿<strong>打火石</strong>就能調整盔甲座的姿勢、角度和位置，不用打指令。</p>
+  <p class="bedrock part">手機版：部分（選單能開，操作比較不順）</p>
+  <details><summary>怎麼玩</summary><ol><li>手上拿打火石，對著空氣（不是盔甲座）點一下，打開選單。</li><li>選要調整的部位或模式。</li><li>拿打火石<strong>左鍵</strong>點盔甲座調整，<strong>右鍵</strong>往反方向調整。</li></ol>
+<p>小技巧：蹲下＋滑鼠滾輪可以切換調整的軸向；拿命名牌可以替盔甲座取名。<code>/ase ?</code> 會列出所有說明。</p></details>
+  <p class="more"><a href="https://hangar.papermc.io/Wolfieheart/ArmorStandEditor-Reborn" target="_blank" rel="noopener">官方頁面 ↗</a></p>
+</article><article class="card" id="bonsai" data-cat="life" data-search="盆栽 用 7 塊磚做一個小盆栽，放土和樹苗或花進去，會自己長、可以收成，裝飾又能小量自動種東西。 盆栽 花盆 裝飾 樹苗">
+  <header><h3>盆栽</h3><span class="tag">資料包</span></header>
+  <p class="sum">用 7 塊磚做一個小盆栽，放土和樹苗或花進去，會自己長、可以收成，裝飾又能小量自動種東西。</p>
+  <p class="bedrock part">手機版：部分（手機上外觀不同）</p>
+  <details><summary>怎麼玩</summary><ol><li>合成：7 塊磚，上兩排各 2 塊、下排 3 塊。</li><li>放好盆栽，拿土類方塊（泥土、黏土、苔蘚塊、泥巴、菌絲土、灰化土、沙子、靈魂沙）對它按右鍵放進去。</li><li>再拿樹苗、蘑菇、花、甘蔗、仙人掌、竹子等對它按右鍵種下去，過一段時間就長好了。</li><li>土和作物不搭的時候，盆栽上方會出現紅字提示。</li></ol></details>
+  
+</article><article class="card" id="jei" data-cat="life" data-search="jei 一鍵擺材料 有在電腦裝 jei 模組的人，查配方時按「+」就會自動把材料擺進工作台、熔爐。 jei 配方 模組 mod">
+  <header><h3>JEI 一鍵擺材料</h3><span class="tag">插件</span><span class="ver">v26.3-0004</span></header>
+  <p class="sum">有在電腦裝 JEI 模組的人，查配方時按「+」就會自動把材料擺進工作台、熔爐。</p>
+  <p class="bedrock no">手機版：不行（只有 Java 版裝模組才有）</p>
+  <details><summary>怎麼玩</summary><ul><li>需要 Java 版 <strong>Fabric</strong> 載入器，裝 <strong>JEI</strong>（26.3 版）和 <strong>Fabric API</strong>。</li><li>沒裝模組的人不受影響，這個功能是給想查配方的人用的。</li><li>按住 Shift 再按「+」會一次擺最多份。</li></ul></details>
+  <p class="more"><a href="https://modrinth.com/mod/jei" target="_blank" rel="noopener">官方頁面 ↗</a></p>
+</article><article class="card" id="enderman" data-cat="life" data-search="終界使者不搬方塊 終界使者不會再把你家的方塊搬走，草地、建築都安全。 ">
+  <header><h3>終界使者不搬方塊</h3><span class="tag">插件</span></header>
+  <p class="sum">終界使者不會再把你家的方塊搬走，草地、建築都安全。</p>
+  <p class="bedrock ok">手機版：可以</p>
+  
+  
+</article><article class="card" id="leafdecay" data-cat="life" data-search="樹葉快速掉落 砍完樹幹，剩下的樹葉很快就會自己掉光，樹苗蘋果一樣會掉。 ">
+  <header><h3>樹葉快速掉落</h3><span class="tag">插件</span><span class="ver">v26.1-build.1</span></header>
+  <p class="sum">砍完樹幹，剩下的樹葉很快就會自己掉光，樹苗蘋果一樣會掉。</p>
+  <p class="bedrock ok">手機版：可以</p>
+  
+  
+</article><article class="card" id="letmedespawn" data-cat="life" data-search="撿了東西的怪也會消失 原版裡撿了東西的怪物會永遠留著，這裡牠們會正常消失，伺服器比較不會卡。 ">
+  <header><h3>撿了東西的怪也會消失</h3><span class="tag">插件</span><span class="ver">v1.26.10.3</span></header>
+  <p class="sum">原版裡撿了東西的怪物會永遠留著，這裡牠們會正常消失，伺服器比較不會卡。</p>
+  <p class="bedrock ok">手機版：可以</p>
+  <details><summary>怎麼玩</summary><ul><li>怪物撿走你的東西，要趁牠還在的時候打回來。</li><li>用命名牌取名的生物不會消失。</li></ul></details>
+  
+</article><article class="card" id="imageframe" data-cat="life" data-search="圖片掛牆 可以把網路上的圖片放到地圖上，掛在物品展示框裡變成一幅畫。目前只有管理員能建立圖片，想放圖可以跟管理員說。 圖片 地圖 掛畫">
+  <header><h3>圖片掛牆</h3><span class="tag">插件</span><span class="ver">v2026.1.5.0</span></header>
+  <p class="sum">可以把網路上的圖片放到地圖上，掛在物品展示框裡變成一幅畫。目前只有管理員能建立圖片，想放圖可以跟管理員說。</p>
+  <p class="bedrock ok">手機版：可以看</p>
+  
+  
+</article></div></section><section class="cat" data-cat="skills"><h2 id="skills">技能與戰鬥</h2><div class="cards"><article class="card" id="auraskills" data-cat="skills" data-search="auraskills 技能系統 挖礦、砍樹、種田、打怪都會累積經驗，技能升級後屬性變強，還能放法力技能。輸入 `/skills` 打開選單。 技能 法力 等級 skills mana">
+  <header><h3>AuraSkills 技能系統</h3><span class="tag">插件</span><span class="ver">v2.4.0</span></header>
+  <p class="sum">挖礦、砍樹、種田、打怪都會累積經驗，技能升級後屬性變強，還能放法力技能。輸入 <code>/skills</code> 打開選單。</p>
+  <p class="bedrock ok">手機版：可以（選單和訊息都看得到）</p>
+  <details><summary>怎麼玩</summary><p><strong>11 個技能</strong>，每個最高 100 級：農耕、伐木、挖礦、釣魚、挖掘、箭術、防禦、戰鬥、敏捷、鍊金、附魔。做對應的事就會累積經驗，升級會提高屬性（例如生命、力量、智慧）。</p>
+<p><strong>法力技能</strong>：技能練到 6 級解鎖，之後每 6 級變強一次。不用蹲下：</p>
+<div class="table"><table><thead><tr><th>技能</th><th>怎麼放</th><th>效果</th></tr></thead><tbody><tr><td>農耕</td><td>拿鋤頭按右鍵，再採收作物</td><td>一段時間內自動補種</td></tr><tr><td>伐木</td><td>拿斧頭按右鍵，再砍原木</td><td>一段時間內整棵樹一次砍倒</td></tr><tr><td>挖礦</td><td>拿鎬子按右鍵，再挖石頭或礦</td><td>挖得超快</td></tr><tr><td>挖掘</td><td>拿鏟子按右鍵，再挖泥土沙子</td><td>一次挖掉一大片</td></tr><tr><td>戰鬥</td><td>拿劍按右鍵，再打怪</td><td>攻擊速度變快</td></tr><tr><td>釣魚</td><td>拿釣竿，用左鍵打被鉤住的生物</td><td>額外傷害</td></tr><tr><td>箭術</td><td>拿弓按左鍵切換</td><td>拉滿弓傷害更高</td></tr><tr><td>防禦</td><td>拿盾牌按左鍵</td><td>受傷改扣法力</td></tr></tbody></table></div>
+<p><strong>常用指令</strong></p>
+<ul><li><code>/skills</code>：技能選單（點進去看每級獎勵）</li><li><code>/stats</code>：看自己的屬性</li><li><code>/mana</code>：看剩多少法力</li><li><code>/sk top 技能</code>：排行榜，例如 <code>/sk top mining</code></li><li><code>/sk sources 技能</code>：這個技能做什麼會加經驗</li><li><code>/abtoggle</code>：開關畫面下方的經驗提示</li></ul></details>
+  <p class="more"><a href="https://modrinth.com/plugin/auraskills" target="_blank" rel="noopener">官方頁面 ↗</a></p>
+</article><article class="card" id="pepeforge" data-cat="skills" data-search="pepeforge 特殊武器 新增武士刀、巨劍、鐮刀、風刃、重錨、飛刀等十多種有特殊技能的武器和工具，用工作台就能做。 武器 武士刀 巨劍 鐮刀 pepeforge">
+  <header><h3>PepeForge 特殊武器</h3><span class="tag">插件</span><span class="ver">v1.4.1</span></header>
+  <p class="sum">新增武士刀、巨劍、鐮刀、風刃、重錨、飛刀等十多種有特殊技能的武器和工具，用工作台就能做。</p>
+  <p class="bedrock part">手機版：部分（能用，手機上外觀是原版物品）</p>
+  <details><summary>怎麼玩</summary><p>每件的合成方式請看「<a href="recipes.html#pepeforge-武器">合成與料理</a>」。重點效果：</p>
+<ul><li><strong>武士刀</strong>：右鍵進入招架姿態，擋近戰、反彈箭（雙手武器，副手要空）。</li><li><strong>鐵／鑽石／獄髓巨劍</strong>：抓準時機揮砍會放出範圍斬擊（雙手武器）。</li><li><strong>鐵／鑽石／獄髓風刃</strong>：右鍵向前衝刺，打到敵人會加速。</li><li><strong>鐮刀</strong>：右鍵一次收成 3×3（鑽石 5×5、獄髓 7×7）並補種。</li><li><strong>新月弓</strong>：一次射 3 支箭只耗 1 支，晚上傷害更高。<strong>新月矛</strong>：連打累積充能後放出連斬。</li><li><strong>重錨</strong>：右鍵丟出去，打到方塊把你拉過去、打到怪把雙方拉近。</li><li><strong>飛刀</strong>：一次做 4 把，右鍵丟出，沒打中可以撿回。</li><li><strong>烈陽之盾</strong>：曬太陽充能，格擋時點燃攻擊者並閃瞎牠。</li><li><strong>風暴裂刃</strong>：累積靜電後，右鍵跳上高空，落地放雷電衝擊波。</li><li><strong>餘燼之牙</strong>：攻擊附帶火焰，但拿著的人沒穿火焰保護會被燙到。</li><li><strong>鑿子</strong>：右鍵切換裝飾方塊的樣式（蹲下右鍵反向）。</li></ul>
+<p>獄髓版本用鍛造台升級（鑽石版＋獄髓升級模板＋獄髓錠）。</p></details>
+  <p class="more"><a href="https://modrinth.com/plugin/pepeforge" target="_blank" rel="noopener">官方頁面 ↗</a></p>
+</article><article class="card" id="fighting-styles" data-cat="skills" data-search="格鬥流派（拳法、劍術） 拿「拳頭」或武士刀戰鬥累積熟練度，學會流派後就能用招式：直拳、連擊、斬擊、衝刺、躍斬…… 拳頭 拳法 劍術 武士刀 流派 招式 fighting">
+  <header><h3>格鬥流派（拳法、劍術）</h3><span class="tag">資料包</span></header>
+  <p class="sum">拿「拳頭」或武士刀戰鬥累積熟練度，學會流派後就能用招式：直拳、連擊、斬擊、衝刺、躍斬……</p>
+  <p class="bedrock part">手機版：部分（招式能用，手機上外觀是原版物品）</p>
+  <details><summary>怎麼玩</summary><p><strong>拳法（拿「拳頭」）</strong></p>
+<p>伺服器每 8 秒會自動發一個「拳頭」物品給你。拿著它左鍵打怪會累積熟練度，熟練度過 100 之後出拳有機率「習得拳法流派」。</p>
+<div class="table"><table><thead><tr><th>操作</th><th>招式</th><th>熟練度要求</th></tr></thead><tbody><tr><td>右鍵</td><td>直拳（抓準時機再按一次右鍵是完美一擊）</td><td>100</td></tr><tr><td>蹲下＋右鍵</td><td>強力直拳</td><td>250</td></tr><tr><td>丟棄鍵（Q）</td><td>狂怒連擊</td><td>400</td></tr><tr><td>蹲下＋Q</td><td>亂拳</td><td>750</td></tr><tr><td>按住蹲下</td><td>格擋（護甲提高）</td><td>—</td></tr></tbody></table></div>
+<p>拿著拳頭按 Q 是出招，不會把它丟掉。招式會消耗耐力，耐力用光會「筋疲力盡」一段時間。</p>
+<p><strong>劍術（拿武士刀）</strong></p>
+<ul><li>武士刀可以合成：工作台斜放「右上 材料、中間 材料、左下 木棍」，材料可用木頭、石頭、銅塊、金塊、鑽石塊、獄髓錠、石英塊、紫水晶塊。</li><li>拿武士刀打怪累積熟練度，過 100 之後有機率習得劍術流派。</li><li><strong>右鍵</strong>切換招式（斬擊、衝刺、三連斬、躍斬、疾走連斬），<strong>左鍵</strong>發動，<strong>蹲下＋左鍵</strong>是蓄力版。</li><li>彩虹紙（8 個羊毛圍 1 張紙）放副手，可以把武士刀換成隨機的特別外觀。</li></ul>
+<p><strong>選單</strong>：輸入 <code>/trigger fs.menu</code> 打開。不想一直收到拳頭，輸入 <code>/trigger fs.menu set 7</code> 關閉補發（再打一次打開）。選單裡也能開關衝刺、蹬牆跳、抓邊。</p>
+<div class="callout warning"><p>殭屍、屍殼、女巫等怪物有 3% 機率變成會用劍術招式的「劍士怪」。</p></div></details>
+  <p class="more"><a href="https://modrinth.com/datapack/fighting-styles" target="_blank" rel="noopener">官方頁面 ↗</a></p>
+</article><article class="card" id="ninja" data-cat="skills" data-search="忍者動作 多了爬洞、攀牆角、翻柵欄、蹬牆跳、牆跑、落地翻滾等動作，跑酷更自由。 忍者 跑酷 蹬牆跳 牆跑 爬">
+  <header><h3>忍者動作</h3><span class="tag">資料包</span></header>
+  <p class="sum">多了爬洞、攀牆角、翻柵欄、蹬牆跳、牆跑、落地翻滾等動作，跑酷更自由。</p>
+  <p class="bedrock part">手機版：部分（動作判定和 Java 版可能不同）</p>
+  <details><summary>怎麼玩</summary><div class="table"><table><thead><tr><th>動作</th><th>怎麼做</th></tr></thead><tbody><tr><td>爬進小洞</td><td>蹲下、視線往下看，對著 1 格高的洞口</td></tr><tr><td>抓牆角</td><td>蹲下，面前牆的上緣可以抓（最久 5 秒）</td></tr><tr><td>翻越柵欄</td><td>跳起來時腳下是柵欄或矮牆</td></tr><tr><td>蹬牆跳</td><td>疾跑跳起來、面前是牆（連續最多 3 次）</td></tr><tr><td>牆跑</td><td>疾跑貼著牆平行跑（約 1 秒）</td></tr><tr><td>落地翻滾</td><td>從 4 格以上高處跳下，空中按蹲下，可以減少摔傷</td></tr></tbody></table></div>
+<p>在水裡、用鞘翅飛行時不會觸發。</p></details>
+  <p class="more"><a href="https://modrinth.com/datapack/ninja-moves" target="_blank" rel="noopener">官方頁面 ↗</a></p>
+</article><article class="card" id="muramasa" data-cat="skills" data-search="妖刀村正 藏在山上荒廢神殿裡的妖刀，很強但有詛咒：帶在身上太久沒殺生物會開始扣血。 村正 妖刀 刀 神殿 詛咒">
+  <header><h3>妖刀村正</h3><span class="tag">資料包</span></header>
+  <p class="sum">藏在山上荒廢神殿裡的妖刀，很強但有詛咒：帶在身上太久沒殺生物會開始扣血。</p>
+  <p class="bedrock part">手機版：部分（能用，手機上外觀是原版物品）</p>
+  <details><summary>怎麼玩</summary><p><strong>去哪拿</strong>：荒廢神殿，出現在櫻花林、尖峭山峰、強風森林、積雪針葉林、原始雲杉針葉林。神殿裡的刀<strong>按右鍵</strong>就拿到。</p>
+<p><strong>怎麼用</strong></p>
+<ul><li>左鍵：往前射出一道長距離斬擊，路上的怪都會受重傷。</li><li>按住右鍵：格擋；剛好在被打到的瞬間格擋會自動反擊。</li><li>快速點一下蹲下，同時按方向鍵：往那個方向閃避。</li><li>刀放副手按住蹲下蓄力，再換回主手：放出範圍連斬。</li></ul>
+<div class="callout warning"><p><strong>詛咒</strong>：妖刀不管放在背包哪裡，帶著超過 90 秒就會<strong>每秒扣 2 顆心，會死人</strong>。30 秒、60 秒時會有靈魂音效提醒。<strong>拿在主手殺掉任何生物</strong>就會重新計時。不用時請放進箱子。</p></div></details>
+  <p class="more"><a href="https://modrinth.com/datapack/cursed-blade-muramasa" target="_blank" rel="noopener">官方頁面 ↗</a></p>
+</article><article class="card" id="blossom-blade" data-cat="skills" data-search="櫻花林的台座之劍 櫻花林裡偶爾會看到一座小台座插著一把劍，空手對它按右鍵就能拿走。 櫻花 劍 台座 grove sword">
+  <header><h3>櫻花林的台座之劍</h3><span class="tag">資料包</span></header>
+  <p class="sum">櫻花林裡偶爾會看到一座小台座插著一把劍，空手對它按右鍵就能拿走。</p>
+  <p class="bedrock ok">手機版：可以</p>
+  <details><summary>怎麼玩</summary><ul><li>只出現在<strong>櫻花林</strong>，大約每 800 格才有一座，找到算你運氣好。</li><li>劍的名字是「Grove Sword」，攻擊 6、附魔<strong>鋒利 V</strong>和<strong>不死剋星 V</strong>，打殭屍骷髏特別痛。</li><li>一座台座只有一把，先拿先贏。</li></ul></details>
+  <p class="more"><a href="https://modrinth.com/datapack/blossom-blade" target="_blank" rel="noopener">官方頁面 ↗</a></p>
+</article></div></section><section class="cat" data-cat="boss"><h2 id="boss">Boss 與怪物</h2><div class="cards"><article class="card" id="random-bosses" data-cat="boss" data-search="隨機 boss 任何怪物生成時都有約 3% 機率變成「隨機 boss」：體型變大、血更厚、打人更痛，打倒會掉鐵、金、綠寶石、鑽石。 boss 隨機 變大 怪物">
+  <header><h3>隨機 Boss</h3><span class="tag">資料包</span></header>
+  <p class="sum">任何怪物生成時都有約 3% 機率變成「隨機 Boss」：體型變大、血更厚、打人更痛，打倒會掉鐵、金、綠寶石、鑽石。</p>
+  <p class="bedrock part">手機版：部分（看得到變大和名字，粒子效果可能不同）</p>
+  <details><summary>怎麼玩</summary><ul><li>認法：名字是深紅色「「稱號」名字」，身上有彩色粒子，體型比一般大。</li><li>一共 4 級，越高級越大越強：血量是原本的 3～6 倍、攻擊 1.8～3 倍、跑得也比較快。</li><li>打倒會掉 2～11 個鐵錠、金錠、綠寶石或鑽石（等級越高越多）。</li><li>苦力怕、骷髏也可能變成 Boss，看到大隻的苦力怕請保持距離。</li></ul></details>
+  
+</article><article class="card" id="moar-bosses" data-cat="boss" data-search="元素首領（wasd moar bosses） 新生成的終界使者和女巫會被換成元素首領，不同地方出不同屬性：煉獄、怒濤、雷霆、撼地、風暴、鋼鐵，還有會丟雞的「kfc 霸王雞」。 boss 首領 元素 女巫 終界使者">
+  <header><h3>元素首領（WASD Moar Bosses）</h3><span class="tag">資料包</span></header>
+  <p class="sum">新生成的終界使者和女巫會被換成元素首領，不同地方出不同屬性：煉獄、怒濤、雷霆、撼地、風暴、鋼鐵，還有會丟雞的「KFC 霸王雞」。</p>
+  <p class="bedrock part">手機版：部分（手機上外觀是原版生物）</p>
+  <details><summary>怎麼玩</summary><div class="table"><table><thead><tr><th>首領</th><th>出現在</th></tr></thead><tbody><tr><td>煉獄</td><td>地獄（扭曲森林以外）</td></tr><tr><td>怒濤</td><td>河流、沙灘、海洋、積雪地帶</td></tr><tr><td>雷霆</td><td>沙漠、惡地、莽原</td></tr><tr><td>撼地</td><td>森林、平原、沼澤、針葉林</td></tr><tr><td>風暴</td><td>高度 130 以上的山上</td></tr><tr><td>鋼鐵</td><td>地底（Y 0 以下）</td></tr><tr><td>KFC 霸王雞</td><td>平原，附近有雞的時候</td></tr></tbody></table></div>
+<ul><li>首領會用火球、冰錐、閃電、落石、狂風等屬性招式，靠近 25 格內就會開打。</li><li>同一時間全世界最多 3 隻；附近沒人太久會自己消失。</li><li>目前打倒後<strong>只有經驗，不會掉東西</strong>。</li></ul></details>
+  
+</article><article class="card" id="ender-dragon" data-cat="boss" data-search="強化終界龍 終界龍變強了：會丟追蹤火球、有 6 種顏色的新水晶，打贏的掉落也更豐富。 終界龍 終界 水晶 龍">
+  <header><h3>強化終界龍</h3><span class="tag">資料包</span></header>
+  <p class="sum">終界龍變強了：會丟追蹤火球、有 6 種顏色的新水晶，打贏的掉落也更豐富。</p>
+  <p class="bedrock part">手機版：部分（手機上看不到新外觀）</p>
+  <details><summary>怎麼玩</summary><p>詳細打法請看「<a href="bosses.html#強化終界龍">Boss 攻略</a>」。</p></details>
+  <p class="more"><a href="https://modrinth.com/datapack/better-ender-dragon" target="_blank" rel="noopener">官方頁面 ↗</a></p>
+</article><article class="card" id="bloodaxe" data-cat="boss" data-search="血斧統領（自製 boss） 伺服器自製 boss，戴紅冠頭盔、拿血斧的巨大屍殼，近戰會讓人出血。不定期以活動形式出現。 boss 血斧 出血 自製">
+  <header><h3>血斧統領（自製 Boss）</h3><span class="tag">資料包</span></header>
+  <p class="sum">伺服器自製 Boss，戴紅冠頭盔、拿血斧的巨大屍殼，近戰會讓人出血。不定期以活動形式出現。</p>
+  <p class="bedrock part">手機版：部分（盔甲外觀看得到）</p>
+  <details><summary>怎麼玩</summary><p>打法請看「<a href="bosses.html#血斧統領">Boss 攻略</a>」。</p></details>
+  
+</article><article class="card" id="tamamo" data-cat="boss" data-search="玉藻前（自製 boss） 伺服器自製的九尾狐 boss。晚上在日式供品神社供 9 片油豆皮、敲鐘就會出現，打贏有機會拿到玉藻扇。 boss 九尾狐 玉藻前 神社 油豆皮 自製">
+  <header><h3>玉藻前（自製 Boss）</h3><span class="tag">資料包</span></header>
+  <p class="sum">伺服器自製的九尾狐 Boss。晚上在日式供品神社供 9 片油豆皮、敲鐘就會出現，打贏有機會拿到玉藻扇。</p>
+  <p class="bedrock part">手機版：部分（尾巴、掉落物圖示看得到）</p>
+  <details><summary>怎麼玩</summary><p>召喚方式和打法請看「<a href="bosses.html#玉藻前">Boss 攻略</a>」，豆腐、油豆皮的做法在「<a href="recipes.html#玉藻前相關">合成與料理</a>」。</p></details>
+  
+</article><article class="card" id="amethyst-golem" data-cat="boss" data-search="紫水晶魔像 地底的「紫水晶礦坑」裡守著一隻紫水晶魔像，走近就會醒來，會揮拳也會從你腳下長出紫水晶。 紫水晶 魔像 傀儡 礦坑 golem">
+  <header><h3>紫水晶魔像</h3><span class="tag">資料包</span></header>
+  <p class="sum">地底的「紫水晶礦坑」裡守著一隻紫水晶魔像，走近就會醒來，會揮拳也會從你腳下長出紫水晶。</p>
+  <p class="bedrock part">手機版：部分（手機上外觀是原版生物）</p>
+  <details><summary>怎麼玩</summary><ul><li><strong>在哪</strong>：紫水晶礦坑是埋在地底的結構，出現在會生成廢棄礦坑的地方。靠近到 20 格內魔像就會出現。</li><li><strong>招式</strong>：近距離揮拳（很痛）；你站在地上 2～16 格遠時，會蓄力在你腳下長出紫水晶簇，記得一直移動。</li><li><strong>掉落</strong>：紫水晶陶片（目前只是收藏品）。</li><li>礦坑的木桶裡有機會找到<strong>紫水晶法杖</strong>：主手拿法杖、副手拿紫水晶碎片，按住右鍵蓄力，就能在瞄準的目標腳下長出紫水晶。</li></ul></details>
+  <p class="more"><a href="https://modrinth.com/datapack/amethyst-golem" target="_blank" rel="noopener">官方頁面 ↗</a></p>
+</article><article class="card" id="blue-depths" data-cat="boss" data-search="深海生物（blue depths） 海洋和河流多了 12 種新生物：鮪魚、鱘魚、箱形水母、大白鯊、虎鯨、鱷魚、電鰻……還有一隻要自己召喚的深海頭目「無名深淵」。 深海 鯊魚 鱷魚 水母 虎鯨 blue depths 海洋 河流">
+  <header><h3>深海生物（Blue Depths）</h3><span class="tag">資料包</span></header>
+  <p class="sum">海洋和河流多了 12 種新生物：鮪魚、鱘魚、箱形水母、大白鯊、虎鯨、鱷魚、電鰻……還有一隻要自己召喚的深海頭目「無名深淵」。</p>
+  <p class="bedrock part">手機版：部分（手機上外觀是原版魚）</p>
+  <details><summary>怎麼玩</summary><p><strong>圖鑑書</strong>：第一次進伺服器會自動拿到一本中文的《Blue Depths 指南》，所有生物、方塊、頭目都寫在裡面。弄丟了：<strong>書＋生鮭魚</strong>合成，再對它按右鍵就會變回完整的書。</p>
+<div class="table"><table><thead><tr><th>地方</th><th>會遇到</th></tr></thead><tbody><tr><td>海洋</td><td>鮪魚、箱形水母、大白鯊、虎鯨；溫暖海洋有公牛鯊</td></tr><tr><td>河流</td><td>鯰魚、鱘魚、大口黑鱸、藍鰓太陽魚、射水魚、電鰻、鱷魚、公牛鯊</td></tr><tr><td>沼澤</td><td>鯰魚</td></tr></tbody></table></div>
+<ul><li><strong>危險</strong>：大白鯊、公牛鯊、鱷魚會主動攻擊，下水前看一下。</li><li><strong>可以養</strong>：鮪魚、鱘魚、鯊魚幼體、鱷魚蛋都能養大。</li><li><strong>新方塊</strong>：深藍烤爐（煙燻爐＋3 銅錠＋藍色染料）一次煮 8 份；海洋工作台（工作台＋鐵錠＋生鮭魚）做鱷魚盔甲等裝備；電極方塊在電鰻附近會發出紅石訊號。</li><li><strong>頭目「無名深淵」</strong>：用書上的材料做出「無名觸媒」在深海召喚。牠會破壞附近建築，<strong>請離家遠一點</strong>再召喚，細節看圖鑑書。</li></ul></details>
+  <p class="more"><a href="https://modrinth.com/datapack/blue-depths-ocean-ecosystem-expansion-datapack" target="_blank" rel="noopener">官方頁面 ↗</a></p>
+</article></div></section><section class="cat" data-cat="food"><h2 id="food">料理與釣魚</h2><div class="cards"><article class="card" id="fishing" data-cat="food" data-search="釣魚擴充（fishing expansion） 釣魚常常會釣上活的魚和水中生物，寶藏多了尋寶地圖、9 種吃了有特殊效果的稀有魚、7 種釣魚附魔，甚至還有頭目。 釣魚 魚 附魔 寶藏 地圖 頭目">
+  <header><h3>釣魚擴充（Fishing Expansion）</h3><span class="tag">資料包</span></header>
+  <p class="sum">釣魚常常會釣上活的魚和水中生物，寶藏多了尋寶地圖、9 種吃了有特殊效果的稀有魚、7 種釣魚附魔，甚至還有頭目。</p>
+  <p class="bedrock part">手機版：部分（手機上稀有魚外觀不同）</p>
+  <details><summary>怎麼玩</summary><ul><li><strong>釣到活的</strong>：很多時候拉上來的是活生生的鱈魚、熱帶魚、魷魚、海龜、美西螈、海豚，偶爾還有溺屍和守衛者，小心。</li><li><strong>稀有魚 9 種</strong>（寶藏）：吃了有效果，例如鮟鱇魚（夜視）、錦鯉（挖掘加速）、鯊魚（力量 III）、水母（回復 III）。</li><li><strong>新附魔</strong>：海洋魚餌（上鉤更快）、尋寶獵人（寶藏更多）、魚鉤猛擊（魚鉤會打傷生物）、終界魚鉤（傳送到魚鉤位置）等，附魔書可以從釣魚寶藏拿到。</li><li><strong>寶藏</strong>：沉船、埋藏寶藏、海底神殿等尋寶地圖，海龜裝備，還有 Prisma 的唱片和金魚。</li><li><strong>頭目「遠古沉屍」</strong>：寶藏裡的「遠古沉屍之心」丟進「中間有水的海磷石磚圓環」就會召喚。400 血、雙持三叉戟，會下三叉戟雨，準備好再召喚。</li><li>你釣到的魚數會記在排行榜上。</li></ul></details>
+  <p class="more"><a href="https://modrinth.com/datapack/ly-fishing-expansion" target="_blank" rel="noopener">官方頁面 ↗</a></p>
+</article><article class="card" id="crop-kettle" data-cat="food" data-search="料理系統（crop &amp; kettle） 7 種新作物、上百道料理：煮飯、炸雞、漢堡、辣椒燉肉、葡萄酒……用「烹飪鍋」把食材丟進去就會煮。 料理 烹飪 作物 稻米 玉米 番茄 漢堡 酒 crop kettle">
+  <header><h3>料理系統（Crop &amp; Kettle）</h3><span class="tag">資料包</span></header>
+  <p class="sum">7 種新作物、上百道料理：煮飯、炸雞、漢堡、辣椒燉肉、葡萄酒……用「烹飪鍋」把食材丟進去就會煮。</p>
+  <p class="bedrock part">手機版：部分（能煮，手機上看不到料理外觀）</p>
+  <details><summary>怎麼玩</summary><p><strong>新作物怎麼拿</strong></p>
+<div class="table"><table><thead><tr><th>作物</th><th>種子來源</th></tr></thead><tbody><tr><td>玉米、稻米、生菜、番茄</td><td>打草時有機率掉</td></tr><tr><td>辣椒</td><td>地獄要塞的箱子</td></tr><tr><td>葡萄</td><td>沉船的補給箱</td></tr><tr><td>咖啡</td><td>叢林神廟的箱子，或跟青蛙商人「費茲」買</td></tr></tbody></table></div>
+<p><strong>烹飪鍋</strong>：鍋釜＋營火合成，放在熱源上，把食材對著鍋子按右鍵丟進去（也能用漏斗），湊齊食譜就會煮出料理。</p>
+<p><strong>食譜書</strong>：書＋小麥合成。撿到新食材、做出新料理會自動解鎖頁面，不知道怎麼煮就翻它。</p>
+<p>幾道入門料理：</p>
+<div class="table"><table><thead><tr><th>料理</th><th>食材</th></tr></thead><tbody><tr><td>薯條</td><td>馬鈴薯＋食用油</td></tr><tr><td>炸雞</td><td>雞肉＋食用油＋小麥</td></tr><tr><td>蛋炒飯</td><td>稻米＋蛋＋任一蔬菜</td></tr><tr><td>辣椒燉肉</td><td>番茄＋辣椒＋牛肉</td></tr><tr><td>漢堡</td><td>麵包＋牛肉＋生菜＋番茄</td></tr></tbody></table></div>
+<p>另外還有砧板、菜刀、鐮刀、蒸餾器、酒架（葡萄酒放越久越強）、新唱片和畫作。青蛙商人「費茲」住在沼澤、黑橡木森林、雪地的小屋裡。農夫村民也會收購新作物。</p></details>
+  <p class="more"><a href="https://modrinth.com/datapack/crop-and-kettle" target="_blank" rel="noopener">官方頁面 ↗</a></p>
+</article><article class="card" id="martini" data-cat="food" data-search="更多燒煉配方（martini&#x27;s） 營火能烤更多東西（礦石、圓石、沙子、腐肉都行），高爐、煙燻爐也多了不少配方，前期沒有熔爐也能過。 營火 高爐 煙燻爐 熔煉 皮革 木炭">
+  <header><h3>更多燒煉配方（Martini&#x27;s）</h3><span class="tag">資料包</span></header>
+  <p class="sum">營火能烤更多東西（礦石、圓石、沙子、腐肉都行），高爐、煙燻爐也多了不少配方，前期沒有熔爐也能過。</p>
+  <p class="bedrock ok">手機版：可以</p>
+  <details><summary>怎麼玩</summary><div class="table"><table><thead><tr><th>用什麼烤</th><th>放什麼</th><th>得到</th></tr></thead><tbody><tr><td>營火</td><td>生鐵、生金、生銅</td><td>錠（比熔爐慢）</td></tr><tr><td>營火</td><td>圓石、沙子</td><td>石頭、玻璃</td></tr><tr><td>營火</td><td><strong>腐肉</strong></td><td><strong>皮革</strong></td></tr><tr><td>營火</td><td>原木、木棍、竹子</td><td>木炭</td></tr><tr><td>營火</td><td>混凝土粉末</td><td>混凝土</td></tr><tr><td>高爐</td><td>沙子、黏土、濕海綿</td><td>玻璃、陶瓦、海綿</td></tr><tr><td>煙燻爐</td><td>各種生肉、馬鈴薯</td><td>熟食（很快）</td></tr></tbody></table></div>
+<p>挖掉營火有機會多掉木炭或煤炭；挖終界箱會多掉黑曜石。</p></details>
+  
+</article><article class="card" id="prismacraft" data-cat="food" data-search="海洋遺跡與螃蟹（prismacraft） 沙灘有各種顏色的螃蟹，海裡多了遺跡、水母和潮汐守衛，還有捕魚籠、魚叉、海磷石裝備等新道具。 螃蟹 海洋 遺跡 捕魚籠 唱片 prisma">
+  <header><h3>海洋遺跡與螃蟹（PrismaCraft）</h3><span class="tag">資料包</span></header>
+  <p class="sum">沙灘有各種顏色的螃蟹，海裡多了遺跡、水母和潮汐守衛，還有捕魚籠、魚叉、海磷石裝備等新道具。</p>
+  <p class="bedrock part">手機版：部分（手機上外觀是原版物品）</p>
+  <details><summary>怎麼玩</summary><ul><li><strong>螃蟹</strong>：只在沙灘，有棕、紅、黃、藍和稀有的青色。蟹鉗放副手可以摸得更遠（互動距離 +2.5）。</li><li><strong>水母</strong>：魷魚很多的海域會冒出來；<strong>潮汐守衛</strong>：海底神殿附近守衛者聚集時出現。</li><li><strong>海洋遺跡</strong>：祭壇、拱門、石柱、雕像、水井等 8 種，散在海底。</li><li><strong>捕魚籠</strong>：放進海裡或河裡，裝魚餌等 15 分鐘後收成，魚餌越好寶藏越多。</li><li>漁夫村民多了新交易（釣魚書、漁夫帽、海膽等）。</li><li>新畫作「稜晶」「祭壇」會在你掛一般畫的時候隨機出現。</li><li>唱片「Ocean」只能從<strong>釣魚的寶藏</strong>釣到，很稀有。</li></ul></details>
+  <p class="more"><a href="https://modrinth.com/datapack/prisma-craft" target="_blank" rel="noopener">官方頁面 ↗</a></p>
+</article></div></section><section class="cat" data-cat="explore"><h2 id="explore">探索與建築</h2><div class="cards"><article class="card" id="structures" data-cat="explore" data-search="新建築（地牢、酒館、村莊、遺跡） 世界裡多了幾百種原版風格的建築：各地風格的酒館、了望塔、地牢、維京村、瑞士村、石陣、挑戰塔、廢墟……出門探險更有得逛。 建築 地牢 酒館 村莊 遺跡 塔 探索">
+  <header><h3>新建築（地牢、酒館、村莊、遺跡）</h3><span class="tag">資料包</span></header>
+  <p class="sum">世界裡多了幾百種原版風格的建築：各地風格的酒館、了望塔、地牢、維京村、瑞士村、石陣、挑戰塔、廢墟……出門探險更有得逛。</p>
+  <p class="bedrock ok">手機版：可以（都是原版方塊）</p>
+  <details><summary>怎麼玩</summary><p><strong>只會出現在新生成的地方</strong>，往沒去過的方向走就找得到。為了不擠在一起，伺服器把建築之間的距離拉大了。</p>
+<div class="table"><table><thead><tr><th>類型</th><th>例子</th></tr></thead><tbody><tr><td>酒館、營地</td><td>各種木材風格的酒館（森林、雪地、沙漠、櫻花…）、針葉林營地</td></tr><tr><td>村莊</td><td>雪地針葉林的維京村、草甸的瑞士村、叢林的部落村、蘑菇島的幻想村、深海的船屋村</td></tr><tr><td>地牢</td><td>地下墓穴、亡靈地牢、沙漠／冰原／沼澤專屬地牢</td></tr><tr><td>遺跡</td><td>平原石陣、沙漠黑曜石尖碑、舊莊園、廢棄禮拜堂、墓園、惡地金字塔</td></tr><tr><td>塔</td><td>森林了望塔、冰原／沙漠／沼澤的挑戰塔、深暗之域的幽匿塔</td></tr><tr><td>海裡</td><td>導管遺跡、海底稜鏡牢籠、沉船殘骸</td></tr><tr><td>地獄</td><td>骷髏營地、豬布林營地</td></tr></tbody></table></div>
+<p>裡面的箱子都有戰利品，有些有怪物守著。</p></details>
+  
+</article><article class="card" id="japanese" data-cat="explore" data-search="日式建築 櫻花林裡有日式村落、茶屋、鳥居橋，平原上可能遇到日式寺廟，運氣好還會看到日本城；森林和櫻花林的小神社可以召喚玉藻前。 日式 神社 城 寺廟 櫻花 村莊">
+  <header><h3>日式建築</h3><span class="tag">資料包</span></header>
+  <p class="sum">櫻花林裡有日式村落、茶屋、鳥居橋，平原上可能遇到日式寺廟，運氣好還會看到日本城；森林和櫻花林的小神社可以召喚玉藻前。</p>
+  <p class="bedrock ok">手機版：可以（都是原版方塊）</p>
+  <details><summary>怎麼玩</summary><div class="table"><table><thead><tr><th>建築</th><th>在哪裡</th><th>稀有度</th></tr></thead><tbody><tr><td>日式街道、茶屋、櫻花橋、樹屋、水晶洞</td><td>櫻花林</td><td>常見</td></tr><tr><td>櫻花神社</td><td>櫻花林</td><td>常見</td></tr><tr><td>森林神社</td><td>森林</td><td>少見</td></tr><tr><td>日式寺廟</td><td>平原</td><td>很少見</td></tr><tr><td>日本城</td><td>櫻花林</td><td>非常少見</td></tr></tbody></table></div>
+<p>兩種神社是召喚 Boss「玉藻前」的地方，詳見 <a href="bosses.html#玉藻前">Boss 攻略</a>。</p></details>
+  
+</article><article class="card" id="oldmap" data-cat="explore" data-search="舊地圖的建築 以前舊地圖的建築已經搬到這個世界來了，探索時說不定會遇到熟悉的地方。 ">
+  <header><h3>舊地圖的建築</h3><span class="tag">伺服器</span></header>
+  <p class="sum">以前舊地圖的建築已經搬到這個世界來了，探索時說不定會遇到熟悉的地方。</p>
+  
+  
+  
+</article></div></section><section class="cat" data-cat="achieve"><h2 id="achieve">成就與紀錄</h2><div class="cards"><article class="card" id="tab" data-cat="achieve" data-search="tab 玩家列表 按 tab 可以看到線上人數、每個人的延遲和伺服器順不順（tps）；名字旁的數字是**死亡次數**。 tab 延遲 死亡次數">
+  <header><h3>Tab 玩家列表</h3><span class="tag">插件</span><span class="ver">v6.2.1</span></header>
+  <p class="sum">按 Tab 可以看到線上人數、每個人的延遲和伺服器順不順（TPS）；名字旁的數字是<strong>死亡次數</strong>。</p>
+  <p class="bedrock part">手機版：部分</p>
+  
+  
+</article><article class="card" id="leaderboard" data-cat="achieve" data-search="排行榜統計 伺服器自製，統計每個人的死亡次數、擊殺怪物數、上線分鐘數和釣到的魚。 排行榜 死亡 擊殺 釣魚">
+  <header><h3>排行榜統計</h3><span class="tag">資料包</span></header>
+  <p class="sum">伺服器自製，統計每個人的死亡次數、擊殺怪物數、上線分鐘數和釣到的魚。</p>
+  <p class="bedrock ok">手機版：可以</p>
+  <details><summary>怎麼玩</summary><ul><li>目前按 Tab 時名字旁顯示的是死亡次數。</li><li>從 2026-12-06 下午開始計算，之前的不算。</li></ul></details>
+  
+</article><article class="card" id="music" data-cat="achieve" data-search="自製唱片「彥霖歌劇」 伺服器自己做的唱片，放進唱片機可以聽。想要的話找管理員拿。 唱片 音樂 彥霖">
+  <header><h3>自製唱片「彥霖歌劇」</h3><span class="tag">資料包</span></header>
+  <p class="sum">伺服器自己做的唱片，放進唱片機可以聽。想要的話找管理員拿。</p>
+  <p class="bedrock part">手機版：部分（手機版可能聽不到聲音）</p>
+  
+  
+</article><article class="card" id="bacap" data-cat="achieve" data-search="上千個新成就（bacap） 多了 16 個分頁、一千多個成就，從挖礦、農業到超級挑戰都有，完成會給經驗，有些還有物品獎勵。 成就 進度 bacap advancement">
+  <header><h3>上千個新成就（BACAP）</h3><span class="tag">資料包</span></header>
+  <p class="sum">多了 16 個分頁、一千多個成就，從挖礦、農業到超級挑戰都有，完成會給經驗，有些還有物品獎勵。</p>
+  <p class="bedrock part">手機版：部分（手機版看不到成就畫面，但獎勵照拿）</p>
+  <details><summary>怎麼玩</summary><ul><li>按 <code>L</code> 打開成就畫面（Java 版）。</li><li>完成成就的訊息只有你自己看得到，不會洗聊天室。</li><li>獎勵大多是經驗（50～1000 點），部分會給青金石、鐵錠、綠寶石等物品。</li></ul></details>
+  <p class="more"><a href="https://modrinth.com/datapack/blazeandcaves-advancements-pack" target="_blank" rel="noopener">官方頁面 ↗</a></p>
+</article></div></section><section class="cat" data-cat="join"><h2 id="join">連線與相容</h2><div class="cards"><article class="card" id="geyser" data-cat="join" data-search="手機版也能玩 手機、平板、switch、xbox 的基岩版也能連進來，跟 java 版玩家一起玩。 手機 基岩版 bedrock geyser">
+  <header><h3>手機版也能玩</h3><span class="tag">插件</span><span class="ver">v2.12.1-SNAPSHOT</span></header>
+  <p class="sum">手機、平板、Switch、Xbox 的基岩版也能連進來，跟 Java 版玩家一起玩。</p>
+  <p class="bedrock part">手機版：就是給手機版用的</p>
+  <details><summary>怎麼玩</summary><p>連線方式和帳號連結請看「<a href="join.html">加入教學</a>」。手機版看不到的東西請看「<a href="resourcepacks.html">資源包與手機版</a>」。</p></details>
+  <p class="more"><a href="https://geysermc.org" target="_blank" rel="noopener">官方頁面 ↗</a></p>
+</article><article class="card" id="viaversion" data-cat="join" data-search="其他 java 版本也能連 用的不是 26.3 也大多連得進來，但新東西可能顯示怪怪的，建議還是用 26.3。 版本 via">
+  <header><h3>其他 Java 版本也能連</h3><span class="tag">插件</span><span class="ver">v5.12.3</span></header>
+  <p class="sum">用的不是 26.3 也大多連得進來，但新東西可能顯示怪怪的，建議還是用 26.3。</p>
+  <p class="bedrock part">手機版：不相關</p>
+  
+  
+</article></div></section><p id="empty" class="empty" hidden>找不到符合的項目，換個關鍵字試試。</p>
+</main>
+<footer class="foot">
+  <p>賈馬士柳 Minecraft 朋友服・伺服器位址 <code>jamseliu-mc.duckdns.org</code>・Java 版 26.3</p>
+  <p>清單更新於 2026-12-07。本站不是 Minecraft 官方網站，與 Mojang、Microsoft 無關；各插件、資料包、資源包著作權屬於原作者。</p>
+</footer>
+</body>
+</html>
