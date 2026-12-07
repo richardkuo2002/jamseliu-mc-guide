@@ -148,3 +148,21 @@ details ul, details ol { padding-left: 1.3em; }
 .rc.mini .ings::before { content: "材料："; color: var(--muted); }
 .rpack { margin: 1.4em 0 .5em; }
 .rpack small { color: var(--muted); font-weight: normal; font-size: .85rem; }
+
+/* 物品連結與合成卡預覽 */
+a.xl { text-decoration: underline dotted; text-decoration-thickness: 1.5px; cursor: pointer; }
+a.xl:hover, a.xl:focus-visible { text-decoration-style: solid; }
+.xprev { position: fixed; z-index: 30; width: max-content; max-width: min(340px, calc(100vw - 16px)); pointer-events: none;
+  filter: drop-shadow(0 6px 18px rgba(0,0,0,.28)); }
+.xprev .card { margin: 0; border-color: var(--grass); }
+.rc[id] { scroll-margin-top: 220px; }
+.card.flash { animation: cardflash 2.2s ease-out; }
+@keyframes cardflash { 0%, 35% { box-shadow: 0 0 0 4px var(--accent); border-color: var(--accent); } 100% { box-shadow: 0 0 0 0 transparent; } }
+.card:focus { outline: none; }
+@media (prefers-reduced-motion: reduce) { .card.flash { animation: none; box-shadow: 0 0 0 4px var(--accent); } }
+
+/* 自訂 Boss 圖片：統一 3:2 橫幅、同樣的外框、深色底、圖說在下方 */
+.boss-art { margin: .4em 0 1.2em; max-width: 600px; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; background: #0d1220; }
+.boss-art img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; object-position: var(--pos, 50% 40%); }
+.boss-art figcaption { padding: 8px 14px; font-size: .9rem; color: var(--muted); background: var(--panel); border-top: 1px solid var(--line); }
+.boss-art figcaption strong { color: var(--ink); }
