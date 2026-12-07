@@ -19,7 +19,7 @@
 <main id="main" class="wide">
 <h1>玩法總覽</h1>
 
-<p>伺服器目前有 28 個插件和 36 個資料包，下面整理成玩家看得懂的樣子（管理用、純翻譯的不列）。點「怎麼玩」展開說明，也可以直接搜尋。</p><div class="filter"><input type="search" id="q" placeholder="搜尋，例如：釣魚、蹲下、Boss" aria-label="搜尋玩法"><div class="chips" role="group" aria-label="分類"><button class="chip" aria-pressed="true" data-cat="">全部</button><button class="chip" aria-pressed="false" data-cat="life">生活便利</button><button class="chip" aria-pressed="false" data-cat="skills">技能與戰鬥</button><button class="chip" aria-pressed="false" data-cat="boss">Boss 與怪物</button><button class="chip" aria-pressed="false" data-cat="food">料理與釣魚</button><button class="chip" aria-pressed="false" data-cat="explore">探索與建築</button><button class="chip" aria-pressed="false" data-cat="achieve">成就與紀錄</button><button class="chip" aria-pressed="false" data-cat="join">連線與相容</button></div></div><section class="cat" data-cat="life"><h2 id="life">生活便利</h2><div class="cards"><article class="card" id="essentials" data-cat="life" data-search="常用指令（essentials） 設家、回家、請求傳送、回到死亡地點、私訊、寄信……日常用得到的指令都在這裡。 home tpa back 指令 essentials">
+<p>伺服器目前有 28 個插件和 37 個資料包，下面整理成玩家看得懂的樣子（管理用、純翻譯的不列）。點「怎麼玩」展開說明，也可以直接搜尋。</p><div class="filter"><input type="search" id="q" placeholder="搜尋，例如：釣魚、蹲下、Boss" aria-label="搜尋玩法"><div class="chips" role="group" aria-label="分類"><button class="chip" aria-pressed="true" data-cat="">全部</button><button class="chip" aria-pressed="false" data-cat="life">生活便利</button><button class="chip" aria-pressed="false" data-cat="skills">技能與戰鬥</button><button class="chip" aria-pressed="false" data-cat="boss">Boss 與怪物</button><button class="chip" aria-pressed="false" data-cat="food">料理與釣魚</button><button class="chip" aria-pressed="false" data-cat="explore">探索與建築</button><button class="chip" aria-pressed="false" data-cat="achieve">成就與紀錄</button><button class="chip" aria-pressed="false" data-cat="join">連線與相容</button></div></div><section class="cat" data-cat="life"><h2 id="life">生活便利</h2><div class="cards"><article class="card" id="essentials" data-cat="life" data-search="常用指令（essentials） 設家、回家、請求傳送、回到死亡地點、私訊、寄信……日常用得到的指令都在這裡。 home tpa back 指令 essentials">
   <header><h3>常用指令（Essentials）</h3><span class="tag">插件</span><span class="ver">v2.22.1-dev</span></header>
   <p class="sum">設家、回家、請求傳送、回到死亡地點、私訊、寄信……日常用得到的指令都在這裡。</p>
   <p class="bedrock ok">手機版：可以</p>
@@ -142,9 +142,10 @@
   <header><h3>忍者動作</h3><span class="tag">資料包</span></header>
   <p class="sum">多了爬洞、攀牆角、翻柵欄、蹬牆跳、牆跑、落地翻滾等動作，跑酷更自由。預設關閉，輸入 <code>/trigger ninja</code> 打開。</p>
   <p class="bedrock part">手機版：部分（動作判定和 Java 版可能不同）</p>
-  <details><summary>怎麼玩</summary><div class="callout tip"><p>忍者動作<strong>預設是關閉的</strong>，想用的人輸入 <code>/trigger ninja</code> 打開，再輸入一次就關掉，每個人自己決定。這個改動在伺服器下次重啟後生效，到時候所有人（包括原本已經開著的）都會先變成關閉，想用要再打一次。</p></div>
+  <details><summary>怎麼玩</summary><div class="callout tip"><p>忍者動作<strong>預設是關閉的</strong>，想用的人輸入 <code>/trigger ninja</code> 打開，再輸入一次就關掉，每個人自己決定。12/7 改成這樣之後，所有人（包括原本開著的）都先變成關閉，想用要自己再打一次。</p></div>
 <div class="table"><table><thead><tr><th>動作</th><th>怎麼做</th></tr></thead><tbody><tr><td>爬進小洞</td><td>蹲下、視線往下看，對著 1 格高的洞口</td></tr><tr><td>抓牆角</td><td>蹲下，面前牆的上緣可以抓（最久 5 秒）</td></tr><tr><td>翻越柵欄</td><td>跳起來時腳下是柵欄或矮牆</td></tr><tr><td>蹬牆跳</td><td>疾跑跳起來、面前是牆（連續最多 3 次）</td></tr><tr><td>牆跑</td><td>疾跑貼著牆平行跑（約 1 秒）</td></tr><tr><td>落地翻滾</td><td>從 4 格以上高處跳下，空中按蹲下，可以減少摔傷</td></tr></tbody></table></div>
-<p>在水裡、用鞘翅飛行時不會觸發。</p></details>
+<p>在水裡、用鞘翅飛行時不會觸發。</p>
+<p><strong>不用打開也能爬的東西</strong>：柵欄、鐵欄杆、鎖鏈、按鈕、竹子、懸掛式告示牌可以像梯子一樣往上爬。這個對所有人都有效，跟 <code>/trigger ninja</code> 的開關無關，關閉時一樣能爬。</p></details>
   <p class="more"><a href="https://modrinth.com/datapack/ninja-moves" target="_blank" rel="noopener">官方頁面 ↗</a></p>
 </article><article class="card" id="muramasa" data-cat="skills" data-search="妖刀村正 藏在山上荒廢神殿裡的妖刀，很強但有詛咒：帶在身上太久沒殺生物會開始扣血。 村正 妖刀 刀 神殿 詛咒">
   <header><h3>妖刀村正</h3><span class="tag">資料包</span></header>
