@@ -133,3 +133,18 @@ details ul, details ol { padding-left: 1.3em; }
 .cnote { margin-left: 12px; color: var(--muted); font-size: .9rem; }
 .result { font-size: .68rem; line-height: 1.15; padding: 2px; }
 .result { width: auto; min-width: 58px; padding: 2px 6px; font-size: .8rem; }
+
+/* 配方清單 */
+.rcards { grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 10px; }
+.rc { padding: 10px 12px; }
+.rc h3 { font-size: 1rem; margin: 0 0 2px; }
+.rc .rkind { margin: 0 0 6px; color: var(--muted); font-size: .85rem; }
+.rc .ings { margin: 0 0 4px; }
+.rc .vnote { margin: 6px 0 0; color: var(--muted); font-size: .8rem; }
+.rc .craft { margin: 0; }
+.rc .recipe { grid-template-columns: repeat(3, 48px); }
+.rc .recipe span { width: 48px; height: 48px; font-size: .6rem; overflow: hidden; word-break: break-all; }
+.rc .result { font-size: .75rem; max-width: 80px; }
+.rc.mini .ings::before { content: "材料："; color: var(--muted); }
+.rpack { margin: 1.4em 0 .5em; }
+.rpack small { color: var(--muted); font-weight: normal; font-size: .85rem; }
