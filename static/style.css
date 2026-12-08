@@ -230,3 +230,9 @@ main [id] { scroll-margin-top: calc(var(--stick, 64px) + 14px); }
 }
 /* 展開後有合成圖的玩法卡片（例如和風建材），寬螢幕佔滿一整列，合成圖可以並排 */
 @media (min-width: 700px) { .cards > .card:has(> details[open] .rx-list) { grid-column: 1 / -1; } }
+/* 配方清單卡片：格子裡圖示＋小字名稱；材料清單名稱前的小圖示 */
+.recipe span { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0; overflow: hidden; }
+.recipe span img { flex: none; }
+.recipe span i { font-style: normal; font-size: .55rem; line-height: 1.1; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.rc .recipe span img { width: 24px; height: 24px; }
+.nm .icon { width: 1.25em; height: 1.25em; vertical-align: -.25em; margin-right: .2em; }
