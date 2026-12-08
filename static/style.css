@@ -11,7 +11,6 @@
     --grass: #7cbf4f; --grass-dark: #5c9b33; --dirt: #c08a5e; --accent: #fb923c; --ok: #7ccf7f; --part: #f2c14e; --no: #fb7185; --code: #262d25; }
 }
 * { box-sizing: border-box; }
-html { scroll-padding-top: 72px; }
 body { margin: 0; background: var(--bg); color: var(--ink); line-height: 1.75; font-size: 17px; }
 a { color: var(--grass-dark); text-underline-offset: 3px; }
 @media (prefers-color-scheme: dark) { a { color: var(--grass); } }
@@ -48,8 +47,6 @@ h3 { font-size: 1.15rem; margin: 1.4em 0 .4em; }
 h4, h5 { font-size: 1rem; margin: 1.2em 0 .3em; }
 hr { border: none; border-top: 1px dashed var(--line); margin: 2em 0; }
 
-.toc { display: flex; flex-wrap: wrap; gap: 6px 14px; padding: 10px 14px; margin: 0 0 1.4em; background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); font-size: .95rem; }
-.toc strong { width: 100%; color: var(--muted); font-size: .85rem; }
 
 .table { overflow-x: auto; margin: 1em 0; border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel); }
 table { border-collapse: collapse; width: 100%; font-size: .95rem; }
@@ -166,3 +163,70 @@ a.xl:hover, a.xl:focus-visible { text-decoration-style: solid; }
 .boss-art img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; object-position: var(--pos, 50% 40%); }
 .boss-art figcaption { padding: 8px 14px; font-size: .9rem; color: var(--muted); background: var(--panel); border-top: 1px solid var(--line); }
 .boss-art figcaption strong { color: var(--ink); }
+
+/* 本頁目錄（像 Notion）：寬螢幕固定在右邊，窄螢幕是右下角按鈕＋底部抽屜 */
+main [id] { scroll-margin-top: calc(var(--stick, 64px) + 14px); }
+.toc { font-size: .9rem; line-height: 1.45; }
+.toc-head { display: flex; align-items: center; justify-content: space-between; padding: 0 0 6px 12px; }
+.toc-head strong { color: var(--muted); font-size: .8rem; letter-spacing: .05em; }
+.toc nav { display: flex; flex-direction: column; }
+.toc nav a { display: block; padding: 4px 8px 4px 12px; border-left: 2px solid var(--line); color: var(--muted); text-decoration: none; }
+.toc nav a.l3 { padding-left: 26px; font-size: .85rem; }
+.toc nav a:hover { color: var(--ink); background: var(--code); }
+.toc nav a.on { color: var(--grass-dark); border-left-color: var(--grass); font-weight: 700; background: var(--code); }
+@media (prefers-color-scheme: dark) { .toc nav a.on { color: var(--grass); } }
+.toc nav a.gone { display: none; }
+.toc-close, .toc-btn { font: inherit; cursor: pointer; }
+@media (min-width: 1100px) {
+  .page.has-toc { display: grid; grid-template-columns: minmax(0, var(--maxw)) 220px; gap: 0 28px; justify-content: center; padding: 0 18px; }
+  .page.has-toc.wide { grid-template-columns: minmax(0, 1180px) 220px; }
+  .page.has-toc main { margin: 0; padding-left: 0; padding-right: 0; min-width: 0; }
+  .toc { position: sticky; top: calc(var(--top-h, 58px) + 16px); align-self: start; margin-top: 30px;
+    max-height: calc(100vh - var(--top-h, 58px) - 32px); overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; }
+  .toc-close, .toc-btn, .toc-shade { display: none !important; }
+}
+@media (max-width: 1099px) {
+  .toc { position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; max-height: 72vh; overflow-y: auto; overscroll-behavior: contain;
+    background: var(--panel); border-top: 4px solid var(--dirt); border-radius: 14px 14px 0 0; padding: 12px 14px 18px;
+    box-shadow: 0 -8px 30px rgba(0,0,0,.25); transform: translateY(105%); visibility: hidden;
+    transition: transform .25s ease, visibility 0s linear .25s; }
+  .toc.open { transform: none; visibility: visible; transition: transform .25s ease; }
+  .toc nav a { padding-top: 8px; padding-bottom: 8px; font-size: 1rem; }
+  .toc nav a.l3 { font-size: .93rem; }
+  .toc-close { background: none; border: none; color: var(--muted); font-size: 1.6rem; line-height: 1; padding: 2px 8px; }
+  .toc-shade { position: fixed; inset: 0; z-index: 19; background: rgba(0,0,0,.35); }
+  .toc-btn { position: fixed; right: 14px; bottom: calc(14px + env(safe-area-inset-bottom, 0px)); z-index: 18; padding: 8px 14px; border-radius: 999px;
+    border: none; background: var(--grass-dark); color: #fff; font-size: .9rem; box-shadow: 0 4px 14px rgba(0,0,0,.3); }
+  .page.has-toc ~ .foot { padding-bottom: 70px; }
+}
+@media (prefers-reduced-motion: reduce) { .toc, .toc.open { transition: none; } }
+
+/* 內文合成圖（```recipe 區塊、@@craft、@@cook） */
+.rx-list { display: flex; flex-wrap: wrap; gap: 12px 16px; margin: .8em 0 1.2em; }
+.rx { margin: 0; padding: 10px 12px; background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); max-width: 100%; }
+.card .rx { background: var(--bg); }
+.rx-body { display: flex; align-items: center; gap: 8px; }
+.rx-grid { display: grid; grid-template-columns: repeat(3, 56px); gap: 3px; padding: 5px; background: #8b8b8b; border: 3px solid #555; border-radius: 4px; flex: none; }
+.rx-one { padding: 5px; background: #8b8b8b; border: 3px solid #555; border-radius: 4px; flex: none; }
+.rx .slot { position: relative; width: 56px; height: 56px; background: #c6c6c6; border: 2px solid; border-color: #555 #fff #fff #555;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px; color: #222; overflow: hidden; }
+.rx .slot img { width: 28px; height: 28px; image-rendering: pixelated; flex: none; }
+.rx .slot i { font-style: normal; font-size: .62rem; line-height: 1.15; text-align: center; padding: 0 1px; word-break: break-all;
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.rx .slot.txt i { font-size: .68rem; -webkit-line-clamp: 3; }
+.rx-arrow { font-size: 1.6rem; color: var(--muted); flex: none; }
+.rx-out { display: flex; flex-direction: column; align-items: center; gap: 4px; width: 84px; flex: none; }
+.rx .slot.big { width: 64px; height: 64px; border-width: 3px; }
+.rx .slot.big img { width: 42px; height: 42px; }
+.rx .cnt { position: absolute; right: 3px; bottom: 0; font-size: .95rem; color: #fff; text-shadow: 2px 2px 0 #3f3f3f; font-family: ui-monospace, Menlo, monospace; }
+.rx-name { font-size: .82rem; font-weight: 700; text-align: center; line-height: 1.25; }
+.rx figcaption { margin-top: 6px; font-size: .85rem; color: var(--muted); max-width: 290px; }
+@media (max-width: 380px) {
+  .rx-grid { grid-template-columns: repeat(3, 50px); }
+  .rx .slot { width: 50px; height: 50px; }
+  .rx .slot img { width: 24px; height: 24px; }
+  .rx-out { width: 72px; }
+  .rx .slot.big { width: 56px; height: 56px; }
+}
+/* 展開後有合成圖的玩法卡片（例如和風建材），寬螢幕佔滿一整列，合成圖可以並排 */
+@media (min-width: 700px) { .cards > .card:has(> details[open] .rx-list) { grid-column: 1 / -1; } }

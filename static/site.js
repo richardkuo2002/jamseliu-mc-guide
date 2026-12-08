@@ -121,3 +121,107 @@ document.addEventListener('DOMContentLoaded', () => {
   window.addEventListener('popstate', fromHash);
   fromHash();
 });
+
+// 本頁目錄：寬螢幕固定在側邊並標亮目前段落（scroll spy）；窄螢幕用右下角按鈕開關底部抽屜。
+document.addEventListener('DOMContentLoaded', () => {
+  const toc = document.getElementById('toc');
+  if (!toc) return;
+  const links = [...toc.querySelectorAll('nav a')];
+  const targets = links.map(a => document.getElementById(decodeURIComponent(a.getAttribute('href').slice(1))));
+  const btn = document.querySelector('.toc-btn'), shade = document.querySelector('.toc-shade');
+  const top = document.querySelector('.top'), root = document.documentElement;
+  const reduce = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const drawer = () => getComputedStyle(btn).display !== 'none';
+
+  // 頂部導覽列＋（玩法、配方頁）黏在上面的搜尋列的高度，給 scroll-margin-top 用，避免標題被擋住
+  // 搜尋列只有在「已經黏在上面」或「目標在搜尋列下方」時才算進去（配方頁的搜尋列在很下面）
+  const stick = target => {
+    let h = top ? top.getBoundingClientRect().height : 0;
+    root.style.setProperty('--top-h', Math.round(h) + 'px');
+    const f = document.querySelector('.filter');
+    if (f && getComputedStyle(f).position === 'sticky') {
+      const stuck = f.getBoundingClientRect().top <= h + 2;
+      const below = target && (f.compareDocumentPosition(target) & Node.DOCUMENT_POSITION_FOLLOWING);
+      if (target ? below : stuck) h += f.getBoundingClientRect().height;
+    }
+    root.style.setProperty('--stick', Math.round(h) + 'px');
+    return h;
+  };
+  const visible = t => t && t.getClientRects().length > 0;
+
+  let cur = -1, pinUntil = 0;
+  const mark = i => {
+    if (i === cur) return;
+    cur = i;
+    links.forEach((a, j) => { a.classList.toggle('on', j === i); if (j === i) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current'); });
+    const a = links[i];
+    if (a && toc.scrollHeight > toc.clientHeight) {   // 目前的項目捲到目錄看得到的地方（只捲目錄本身，不動頁面）
+      const ar = a.getBoundingClientRect(), tr = toc.getBoundingClientRect();
+      if (ar.top < tr.top + 40 || ar.bottom > tr.bottom - 40) toc.scrollTop += ar.top - tr.top - tr.height / 3;
+    }
+  };
+  const spy = () => {
+    links.forEach((a, j) => a.classList.toggle('gone', !visible(targets[j])));   // 被篩選藏起來的卡片也從目錄藏起來
+    if (Date.now() < pinUntil) return;
+    const line = stick() + 30;
+    let idx = -1, first = -1, last = -1;
+    targets.forEach((t, j) => {
+      if (!visible(t)) return;
+      if (first < 0) first = j;
+      last = j;
+      if (t.getBoundingClientRect().top <= line) idx = j;
+    });
+    if (innerHeight + scrollY >= root.scrollHeight - 4 && last >= 0) idx = last;   // 捲到底：最後一段
+    mark(idx < 0 ? first : idx);
+  };
+  let raf = 0;
+  const later = () => { if (!raf) raf = requestAnimationFrame(() => { raf = 0; spy(); }); };
+  addEventListener('scroll', later, { passive: true });
+  addEventListener('resize', later);
+  document.addEventListener('input', later);
+  document.addEventListener('click', e => { if (e.target.closest('.chip, summary')) setTimeout(later, 0); });
+  document.addEventListener('toggle', later, true);
+
+  const open = o => {
+    toc.classList.toggle('open', o);
+    shade.hidden = !o;
+    btn.setAttribute('aria-expanded', o);
+    if (o) { (links[cur] && !links[cur].classList.contains('gone') ? links[cur] : toc.querySelector('nav a:not(.gone)'))?.focus({ preventScroll: true }); }
+  };
+  btn.addEventListener('click', () => open(!toc.classList.contains('open')));
+  toc.querySelector('.toc-close').addEventListener('click', () => { open(false); btn.focus(); });
+  shade.addEventListener('click', () => open(false));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && toc.classList.contains('open')) { open(false); btn.focus(); } });
+
+  const showAll = () => {   // 玩法總覽：目標卡片被搜尋或分類藏起來時，先恢復成「全部」
+    const q = document.getElementById('q'), all = document.querySelector('.chip[data-cat=""]');
+    if (q && q.value) { q.value = ''; q.dispatchEvent(new Event('input')); }
+    if (all && all.getAttribute('aria-pressed') !== 'true') all.click();
+  };
+  const go = (t, smooth) => {
+    if (!visible(t)) showAll();
+    const d = t.matches('article.card') && t.querySelector(':scope > details');
+    if (d) d.open = true;   // 跳到玩法卡片時順便展開「怎麼玩」
+    stick(t);
+    t.scrollIntoView({ behavior: smooth ? 'smooth' : 'auto', block: 'start' });
+  };
+  links.forEach((a, j) => a.addEventListener('click', e => {
+    const t = targets[j];
+    if (!t) return;
+    e.preventDefault();
+    const wasDrawer = drawer() && toc.classList.contains('open');
+    if (wasDrawer) open(false);
+    go(t, !reduce());
+    history.pushState(null, '', a.getAttribute('href'));
+    mark(j); pinUntil = Date.now() + 1200;   // 平滑捲動途中維持點到的那一項
+    if (wasDrawer) btn.focus({ preventScroll: true });
+  }));
+  addEventListener('scrollend', () => { pinUntil = 0; later(); });
+
+  stick();
+  // 從別頁帶 #標題 進來：等高度算好再對齊一次（card- 開頭的配方卡交給上面的物品連結處理）
+  const h = decodeURIComponent(location.hash.slice(1));
+  const t0 = h && !h.startsWith('card-') && document.getElementById(h);
+  if (t0) requestAnimationFrame(() => go(t0, false));
+  spy();
+});
