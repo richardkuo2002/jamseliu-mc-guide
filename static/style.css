@@ -207,6 +207,7 @@ main [id] { scroll-margin-top: calc(var(--stick, 64px) + 14px); }
 .card .rx { background: var(--bg); }
 .rx-body { display: flex; align-items: center; gap: 8px; }
 .rx-grid { display: grid; grid-template-columns: repeat(3, 56px); gap: 3px; padding: 5px; background: #8b8b8b; border: 3px solid #555; border-radius: 4px; flex: none; }
+.rx-smith { display: flex; gap: 3px; }
 .rx-one { padding: 5px; background: #8b8b8b; border: 3px solid #555; border-radius: 4px; flex: none; }
 .rx .slot { position: relative; width: 56px; height: 56px; background: #c6c6c6; border: 2px solid; border-color: #555 #fff #fff #555;
   display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px; color: #222; overflow: hidden; }
