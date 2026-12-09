@@ -19,7 +19,7 @@
 <div class="page has-toc wide">
 <main id="main" class="wide">
 <h1>玩法總覽</h1>
-<p>伺服器目前有 31 個插件和 55 個資料包，下面整理成玩家看得懂的樣子（管理用、純翻譯的不列）。點「怎麼玩」展開說明，也可以直接搜尋。</p><div class="filter"><input type="search" id="q" placeholder="搜尋，例如：釣魚、蹲下、Boss" aria-label="搜尋玩法"><div class="chips" role="group" aria-label="分類"><button class="chip" aria-pressed="true" data-cat="">全部</button><button class="chip" aria-pressed="false" data-cat="life">生活便利</button><button class="chip" aria-pressed="false" data-cat="skills">技能與戰鬥</button><button class="chip" aria-pressed="false" data-cat="boss">Boss 與怪物</button><button class="chip" aria-pressed="false" data-cat="food">料理與釣魚</button><button class="chip" aria-pressed="false" data-cat="explore">探索與建築</button><button class="chip" aria-pressed="false" data-cat="achieve">成就與紀錄</button><button class="chip" aria-pressed="false" data-cat="join">連線與相容</button></div></div><section class="cat" data-cat="life"><h2 id="life">生活便利</h2><div class="cards"><article class="card" id="essentials" data-cat="life" data-search="常用指令（essentials） 設家、回家、請求傳送、回到死亡地點、私訊、寄信……日常用得到的指令都在這裡。 home tpa back 指令 essentials">
+<p>伺服器目前有 31 個插件和 58 個資料包，下面整理成玩家看得懂的樣子（管理用、純翻譯的不列）。點「怎麼玩」展開說明，也可以直接搜尋。</p><div class="filter"><input type="search" id="q" placeholder="搜尋，例如：釣魚、蹲下、Boss" aria-label="搜尋玩法"><div class="chips" role="group" aria-label="分類"><button class="chip" aria-pressed="true" data-cat="">全部</button><button class="chip" aria-pressed="false" data-cat="life">生活便利</button><button class="chip" aria-pressed="false" data-cat="skills">技能與戰鬥</button><button class="chip" aria-pressed="false" data-cat="boss">Boss 與怪物</button><button class="chip" aria-pressed="false" data-cat="food">料理與釣魚</button><button class="chip" aria-pressed="false" data-cat="explore">探索與建築</button><button class="chip" aria-pressed="false" data-cat="achieve">成就與紀錄</button><button class="chip" aria-pressed="false" data-cat="join">連線與相容</button></div></div><section class="cat" data-cat="life"><h2 id="life">生活便利</h2><div class="cards"><article class="card" id="essentials" data-cat="life" data-search="常用指令（essentials） 設家、回家、請求傳送、回到死亡地點、私訊、寄信……日常用得到的指令都在這裡。 home tpa back 指令 essentials">
   <header><h3>常用指令（Essentials）</h3><span class="tag">插件</span><span class="ver">v2.22.1-dev</span></header>
   <p class="sum">設家、回家、請求傳送、回到死亡地點、私訊、寄信……日常用得到的指令都在這裡。</p>
   <p class="bedrock ok">手機版：可以</p>
@@ -130,19 +130,27 @@
 <p><strong>提醒</strong></p>
 <ul><li>Jade 看榻榻米、障子牆板、緣側、紙門牆板，會顯示「棕色蘑菇方塊」，這是正常的。</li><li>手機（基岩版）玩家看到的是原本的方塊，但一樣能放、能挖、能開門。</li></ul></details>
   
-</article><article class="card" id="builder" data-cat="life" data-search="建築機器人（/bb） 挑一張藍圖、準備好材料，戴工地帽的工人就會一格一格幫你蓋房子。目前有和風宅邸和和風島西區的建築共 14 張藍圖。 建築 機器人 蓋房子 藍圖 工地 工地箱 工地樁 bb 和風 宅邸 自動建造">
-  <header><h3>建築機器人（/bb）</h3><span class="tag">插件</span><span class="ver">v1.0</span></header>
-  <p class="sum">挑一張藍圖、準備好材料，戴工地帽的工人就會一格一格幫你蓋房子。目前有和風宅邸和和風島西區的建築共 14 張藍圖。</p>
-  <p class="bedrock ok">手機版：可以（選單是箱子介面；工人揮手的動作手機上可能看不到）</p>
+</article><article class="card" id="builder" data-cat="life" data-search="建築機器人（/bb） 挑一張藍圖、準備好材料，戴工地帽的工人就會一格一格幫你蓋房子。可以先看整棟的假方塊預覽，也可以讓工人先挖掉擋路的石頭、泥土再蓋。 建築 機器人 蓋房子 藍圖 工地 工地箱 工地樁 bb 和風 宅邸 自動建造 預覽 假方塊 分層 挖地底 整地 清除 地下室 preview clear">
+  <header><h3>建築機器人（/bb）</h3><span class="tag">插件</span><span class="ver">v1.2.0</span></header>
+  <p class="sum">挑一張藍圖、準備好材料，戴工地帽的工人就會一格一格幫你蓋房子。可以先看整棟的假方塊預覽，也可以讓工人先挖掉擋路的石頭、泥土再蓋。</p>
+  <p class="bedrock ok">手機版：可以（選單是箱子介面；工人揮手的動作、假方塊預覽在手機上還沒有人實測過）</p>
   <details><summary>怎麼玩</summary><p><strong>怎麼開工</strong></p>
-<ol><li>輸入 <code>/bb</code> 打開選單，挑一張藍圖，會拿到一根「<strong>工地樁</strong>」（有名字的木棍）。</li><li>拿工地樁對地面按右鍵定位：按的那一格就是藍圖的左前下角，正面朝向你。粒子外框只有你自己看得到。</li><li>拿工地樁<strong>蹲下按右鍵</strong>（或在主選單按「調整位置」）可以轉 90°、左右鏡像、前後左右上下移 1 格、檢查場地、看材料清單。</li><li>場地上有別的方塊就不能開工（草、花、雪片這類可以被蓋掉的除外），「檢查場地」會用紅色粒子標出擋到的格子。沒問題就按「確認位置」。</li><li>對工地外框 16 格內的<strong>木桶或箱子</strong>按右鍵，連結成「<strong>工地箱</strong>」（最多 4 個），把材料放進去。大家都能往工地箱放材料，朋友可以一起出料。</li><li>按「開工」。</li></ol>
+<ol><li>輸入 <code>/bb</code> 打開選單，挑一張藍圖，會拿到一根「<strong>工地樁</strong>」（有名字的旋風桿）。</li><li>拿工地樁對地面按右鍵定位：按的那一格就是藍圖的左前下角，正面朝向你。整棟建築會用<strong>假方塊</strong>顯示在那個位置（見下面的「整棟預覽」），外框是粒子，都只有你自己看得到。</li><li>拿工地樁<strong>蹲下按右鍵</strong>（或在主選單按「調整位置」）可以轉 90°、左右鏡像、前後左右上下移 1 格、檢查場地、看材料清單。</li><li>場地上有別的方塊就不能開工（草、花、雪片這類可以被蓋掉的除外），「檢查場地」會用紅色粒子標出擋到的格子。沒問題就按「確認位置」。</li><li>對工地外框 16 格內的<strong>木桶或箱子</strong>按右鍵，連結成「<strong>工地箱</strong>」（最多 4 個），把材料放進去。大家都能往工地箱放材料，朋友可以一起出料。</li><li>按「開工」。</li></ol>
 <p><strong>蓋的時候</strong></p>
 <ul><li>工人是戴工地帽的盔甲座，會像玩家一樣走路、搭臨時鷹架爬上去，一層一層往上蓋。鷹架蓋完會自己拆掉。</li><li><strong>蓋到哪一格才從工地箱扣那一格的材料</strong>，不會一開始就把材料收走；中途取消也沒有東西要退。</li><li>已經和藍圖一樣的格子會跳過，不扣材料。</li><li><strong>缺料會暫停</strong>：工人頭上會寫缺什麼，也會私訊你。補料之後自己接著蓋。缺料時要有人走到工地箱旁邊放料（沒人在附近時漏斗、礦車不會補料）。</li><li>有在蓋的時候，就算你走開或下線也會繼續蓋；伺服器重開後也會接著蓋。</li><li>選單的「材料清單」會列出每樣材料還缺多少，也可以拿一本「缺料書」。</li><li>展示框、盔甲座、箱子裡的東西、有圖案的旗幟這類工人不會放的，完工時會給你一本「手動清單」書，照著自己補上。</li></ul>
+<p><strong>整棟預覽</strong></p>
+<figure class="boss-art"><img src="static/img/shots/builder-preview.jpg" alt="和風宅邸的整棟假方塊預覽，蓋在一片空地上" loading="lazy"><figcaption>定位之後，整棟藍圖會用假方塊顯示在原地，像已經蓋好一樣</figcaption></figure>
+<ul><li>定位後，藍圖的每一格都用<strong>假方塊</strong>顯示在原地，看起來就像蓋好了。轉向、鏡像、移動時會馬上跟著變。</li><li>假方塊<strong>只有你看得到</strong>，伺服器上的方塊完全沒變，別人看不到，你也挖不到、拿不到。</li><li>電腦版會把假方塊當成實心的，走進預覽範圍可能會被擋住或被拉回來；想走進去看，切成「只顯示第 N 層」或先關掉預覽。</li><li>調整選單最下面一排可以切換（手機也是箱子選單，一樣能按），也可以打指令：</li></ul>
+<div class="table"><table><thead><tr><th>指令</th><th>做什麼</th></tr></thead><tbody><tr><td><code>/bb preview on</code>、<code>/bb preview off</code></td><td>打開、關閉預覽</td></tr><tr><td><code>/bb preview all</code></td><td>全部顯示</td></tr><tr><td><code>/bb preview only 3</code></td><td>只顯示第 3 層（第 1 層是最底層）</td></tr><tr><td><code>/bb preview upto 3</code></td><td>顯示第 1～3 層</td></tr><tr><td><code>/bb preview up</code>、<code>/bb preview down</code></td><td>往上、往下換一層</td></tr><tr><td><code>/bb preview refresh</code></td><td>假方塊被敲掉或不見時，重新送一次</td></tr><tr><td><code>/bb preview remaining</code></td><td>開工後用<strong>淺藍色玻璃</strong>標出還沒蓋好的格子（工地選單第三排也有這個按鈕）</td></tr></tbody></table></div>
+<ul><li>走遠超過 128 格會先收起來，走回來自動再顯示；30 分鐘沒調整會自動關掉。全服同時最多 5 個人開預覽，滿了的人只會看到粒子外框和四個角。</li><li>確認位置、取消、換藍圖時，預覽會自動收掉，不會留下假方塊。</li></ul>
+<p><strong>清掉擋路的天然方塊（挖地底、整地）</strong></p>
+<p>要蓋在地底、山壁裡，或想讓工人先整地時用。<strong>每個工地預設關閉</strong>，在調整選單第 20 格（鎬子圖示）打開，或打 <code>/bb clear on</code>。</p>
+<ul><li>打開後會馬上檢查場地，聊天欄列出要挖掉幾格、是哪些方塊，以及哪些格子不會挖、為什麼。預覽裡用<strong>紅色玻璃</strong>標出會被挖成空氣的格子。</li><li>只挖外框裡面的<strong>天然方塊</strong>：石頭類、泥土、沙、礫石、黏土、雪塊、冰、砂岩等。外框外面一格都不碰。</li><li><strong>不挖的</strong>：<ul><li><strong>玩家放的方塊</strong>（伺服器的方塊紀錄查得到是玩家放的，就一律不挖，算成擋住開工的衝突）。</li><li><strong>礦石</strong>：預設不挖，算衝突，留給你自己挖（可以用時運、絲綢之觸）。挖完再按一次「檢查場地」。</li><li>箱子、熔爐、告示牌這類有內容的方塊，還有基岩、生怪磚等特殊方塊。</li></ul></li><li><strong>挖出來的東西</strong>：照原版掉落規則（像用沒附魔的鐵鎬或鐵鏟挖，石頭變鵝卵石、冰什麼都不掉）<strong>放進工地箱</strong>。<strong>工地箱滿了工地會暫停</strong>，清出空間或多連結一個箱子後自動繼續。東西不會掉在地上。</li><li>順序是先由上往下挖，再由下往上蓋。碰到水、熔岩、會掉下來的沙或礫石、吊著的鐘乳石這類危險的格子，會列成衝突請你先處理。</li><li>「確認位置」要按<strong>兩次</strong>：取消工地時<strong>已經挖掉的不會補回去</strong>，第一次會先警告。確認之後就不能再切換這個開關。</li><li>挖到會露出地表時會提醒你（只提醒不擋），如果是要蓋在地底，記得把位置往下移。</li><li>很早以前蓋的、或用指令貼上的建築，方塊紀錄可能查不到，附近不要開這個功能。</li></ul>
 <p><strong>規則</strong></p>
 <ul><li>每人同時只能有 <strong>1 個</strong>工地；全服同時最多 <strong>2 個</strong>工地在蓋，多的會排隊。</li><li>只有工地主人能暫停、取消、調整。</li><li>伺服器變卡時，工人會自動放慢或暫停。</li></ul>
 <p><strong>藍圖</strong></p>
 <p>目前有 14 張，都是伺服器上已經有的和風建築，大部分分成「原版方塊」和「和風方塊（榻榻米、障子、紙門）」兩種版本：和風宅邸，以及和風島西區的太鼓橋、稻荷社與千本鳥居、水田菜園、茶室、望樓、馬場與弓道場、道場。和風方塊怎麼做看<a href="#wafu">和風建材</a>。</p>
-<p><strong>指令</strong>：<code>/bb</code> 主選單（所有功能都能從這裡按）、<code>/bb list</code> 列出藍圖、<code>/bb status</code> 看工地進度、<code>/bb pause</code>／<code>/bb resume</code> 暫停、繼續、<code>/bb cancel</code> 取消（要再打一次確認）。</p></details>
+<p><strong>指令</strong>：<code>/bb</code> 主選單（所有功能都能從這裡按）、<code>/bb list</code> 列出藍圖、<code>/bb status</code> 看工地進度、<code>/bb check</code> 檢查場地、<code>/bb confirm</code> 確認位置、<code>/bb pause</code>／<code>/bb resume</code> 暫停、繼續、<code>/bb cancel</code> 取消（要再打一次確認）、<code>/bb preview …</code> 預覽、<code>/bb clear on|off</code> 清除開關。</p></details>
   
 </article></div></section><section class="cat" data-cat="skills"><h2 id="skills">技能與戰鬥</h2><div class="cards"><article class="card" id="auraskills" data-cat="skills" data-search="auraskills 技能系統 挖礦、砍樹、種田、養動物、打怪都會累積經驗，技能升級後屬性變強，還能放法力技能。輸入 `/skills` 打開選單。 技能 法力 等級 skills mana 畜牧 繁殖 馴服">
   <header><h3>AuraSkills 技能系統</h3><span class="tag">插件</span><span class="ver">v2.4.0</span></header>
@@ -188,7 +196,7 @@
 <p><strong>衝刺</strong>：快速連按兩下 W／A／S／D，會往那個方向衝刺。衝刺會消耗耐力，有冷卻時間，一般要站在地上才能衝。不想要的人可以自己關：<code>/trigger fs.menu</code> →「設定」→「衝刺設定」，裡面有開關（Toggle Dashing），也能把一般衝刺和蹲下衝刺的力道各自調成 10～100%。</p>
 <p><strong>選單</strong>：輸入 <code>/trigger fs.menu</code> 打開。不想一直收到拳頭，輸入 <code>/trigger fs.menu set 7</code> 關閉補發（再打一次打開）。選單裡也能開關衝刺、蹬牆跳、抓邊。</p>
 <div class="callout warning"><p>殭屍、屍殼、女巫等怪物剛出現時有 3% 機率變成會用劍術招式的「劍士怪」，血量、速度都比較高，部分更強。牠手上拿著<a class="xl" href="recipes.html#card-武士刀" data-card="card-武士刀">武士刀</a>（多半是普通外觀，也可能是黑、白、木等特別外觀），擊倒時刀有機會掉下來。</p>
-<p>夜裡櫻花林、竹林、神社附近的<a href="#ronin">浪人劍客</a>也會用劍術招式，劍術流派的玩家站在 15 格內看牠出招，一樣有機會學會。浪人頭還有 5% 會掉一張劍術招式卷軸。</p></div></details>
+<p>櫻花林、竹林、神社附近的<a href="#ronin">浪人劍客</a>也會用劍術招式，劍術流派的玩家站在 15 格內看牠出招，一樣有機會學會。浪人頭還有 5% 會掉一張劍術招式卷軸。</p></div></details>
   <p class="more"><a href="https://modrinth.com/datapack/fighting-styles" target="_blank" rel="noopener">官方頁面 ↗</a></p>
 </article><article class="card" id="ninja" data-cat="skills" data-search="忍者動作 多了爬洞、攀牆角、翻柵欄、蹬牆跳、牆跑、落地翻滾等動作，跑酷更自由。預設關閉，輸入 `/trigger ninja` 打開。 忍者 跑酷 蹬牆跳 牆跑 爬">
   <header><h3>忍者動作</h3><span class="tag">資料包</span></header>
@@ -273,12 +281,42 @@
   <details><summary>怎麼玩</summary><p>召喚方式和打法請看「<a href="bosses.html#玉藻前">Boss 攻略</a>」，<a class="xl" href="recipes.html#card-豆腐" data-card="card-豆腐">豆腐</a>、<a class="xl" href="recipes.html#card-油豆皮" data-card="card-油豆皮">油豆皮</a>的做法在「<a href="recipes.html#玉藻前相關">合成與料理</a>」。</p>
 <p>打贏每人另外拿 3 個 <img class="icon" src="static/img/items/mod/soul.png" alt="" loading="lazy"> 首領魂晶；掉的九尾的毛皮除了做圍巾，也是<a href="#longsui">龍髓錠</a>的材料。</p></details>
   
-</article><article class="card" id="ronin" data-cat="boss" data-search="浪人劍客（自製怪物） 晚上在櫻花林、竹林、森林、神社附近出沒的流浪武士，會突刺、放落葉旋風把人彈起來、穿過人衝到背後，也會用格鬥流派的劍術招式。打倒有機會拿到玉鋼碎片和斗笠。 浪人 浪人頭 劍客 武士 斗笠 玉鋼 玉鋼碎片 龍髓 神社 夜晚 怪物 穿風刺 山颪 影渡 羽織">
+</article><article class="card" id="troll" data-cat="boss" data-search="凍牙巨魔（自製 boss） 冰川地帶的巨魔 boss，在冰刺平原、雪坡、冰山上待久了，牠會從冰層裡爬出來。會咬人偷攻擊力、豎冰柱、踏地，還會抓旁邊的小怪來吃回血。 boss 巨魔 凍牙 冰川 冰刺平原 雪坡 冰山 冰柱 吞食 凍牙棒 藍冰 魂晶 首領魂晶 龍髓 自製">
+  <header><h3>凍牙巨魔（自製 Boss）</h3><span class="tag">資料包</span></header>
+  <p class="sum">冰川地帶的巨魔 Boss，在冰刺平原、雪坡、冰山上待久了，牠會從冰層裡爬出來。會咬人偷攻擊力、豎冰柱、踏地，還會抓旁邊的小怪來吃回血。</p>
+  <p class="bedrock part">手機版：部分（手機上是戴巨魔頭套的流浪者，招式和掉落一樣）</p>
+  <details><summary>怎麼玩</summary><p>打法請看「<a href="bosses.html#凍牙巨魔">Boss 攻略：凍牙巨魔</a>」。白天晚上都會出現，只有玩家打倒才會掉東西，掉在地上一份大家分。</p>
+<p><strong>專屬武器：<img class="icon" src="static/img/items/mod/frost_club.png" alt="" loading="lazy"> 凍牙棒</strong>（20% 掉落）</p>
+<div class="table"><table><thead><tr><th>項目</th><th>數值</th></tr></thead><tbody><tr><td>攻擊力</td><td>7（鑽石劍也是 7）</td></tr><tr><td>攻擊速度</td><td>1.4（比劍慢一點）</td></tr><tr><td>耐久</td><td>500</td></tr><tr><td>附魔</td><td>掉落時帶隨機附魔（相當於 20 級附魔台）</td></tr><tr><td>特效</td><td>近戰打中時，對方<strong>緩速 I 2 秒</strong>；同一個玩家 3 秒最多觸發一次。射箭、丟三叉戟不算</td></tr></tbody></table></div>
+<p>另外必掉藍冰 2～4、綠寶石 2～5、<img class="icon" src="static/img/items/mod/soul.png" alt="" loading="lazy"> 首領魂晶 3 個（<a href="#longsui">龍髓</a>的材料），經驗 60。</p>
+<p>手機版看到的是放大的流浪者戴巨魔頭套、手拿棒子；新外型只有電腦版看得到。</p></details>
+  
+</article><article class="card" id="frostchirp" data-cat="boss" data-search="寵物：霜啾 打倒霜翎鷲有機會拿到「霜啾蛋」，放在雪或冰上孵一個遊戲日，就會有一隻小冰鳥飄在你肩膀旁邊，怪打你時幫你把牠凍慢。 寵物 霜啾 霜啾蛋 霜啾冰晶 冰鳥 霜翎鷲 孵蛋 孵化 trigger jibp.pet 肩膀 緩速">
+  <header><h3>寵物：霜啾</h3><span class="tag">資料包</span></header>
+  <p class="sum">打倒霜翎鷲有機會拿到「霜啾蛋」，放在雪或冰上孵一個遊戲日，就會有一隻小冰鳥飄在你肩膀旁邊，怪打你時幫你把牠凍慢。</p>
+  <p class="bedrock ok">手機版：可以（指令和孵化都一樣；手機上的外觀還沒有人實測過）</p>
+  <details><summary>怎麼玩</summary><figure class="boss-art"><img src="static/img/shots/frostchirp.jpg" alt="玩家肩膀旁邊飄著一隻小冰鳥霜啾" loading="lazy"><figcaption><strong>霜啾</strong>會飄在主人的肩膀旁邊跟著走（電腦版畫面）</figcaption></figure>
+<p><strong>怎麼拿到</strong></p>
+<p>玩家打倒冰雪 Boss「<a href="bosses.html#霜翎鷲">霜翎鷲</a>」時，有 12% 機率掉一顆 <img class="icon" src="static/img/items/mod/frost_egg.png" alt="" loading="lazy"> <strong>霜啾蛋</strong>。蛋和冰羽弓是分開抽的，運氣好會一起掉；被岩漿或其他怪打死就不會掉。</p>
+<p>剛掉出來的蛋，<strong>誰撿到、誰第一個放下去就是主人</strong>。放下之後就綁定你了：別人撿不走你的蛋，也放不出你的霜啾。</p>
+<p><strong>怎麼孵化</strong></p>
+<ol><li>拿著蛋對地面按右鍵放下。蛋下面那一格要是<strong>雪塊、雪片、冰、浮冰、藍冰或粉雪</strong>，才會累積進度。</li><li>那個區塊有載入時才會算，大約<strong>一個遊戲日（20 分鐘）</strong>孵化。進度到 50%、85% 時蛋殼會出現裂痕。</li><li>對蛋按右鍵可以看孵化進度幾 %。</li><li>孵化的那一刻，<strong>主人要在 16 格內</strong>，不然牠會一直等你回來。</li></ol>
+<p>蛋被打掉不會消失，會變回同一顆蛋掉在原地，只有主人撿得起來，但孵化進度會歸零。</p>
+<p><strong>霜啾會做什麼</strong></p>
+<ul><li>飄在主人的肩膀旁邊跟著走。換維度、伺服器重開、下線再上線都不會弄丟。一個人只能有一隻。</li><li>主人被 8 格內的怪打到時，牠會讓那隻怪<strong>緩速 I 2 秒</strong>（冷卻 10 秒）。叫牠坐下時不會幫忙。</li><li>牠不會攻擊、不會造成傷害，也不能拿來刷怪。</li><li>玩家（包括主人）打不痛牠，但怪物和環境傷害會扣血，每 10 秒回 1 點。血量歸零時，會在原地掉回一顆記著名字的蛋，只有主人撿得到，要重新孵一次。</li></ul>
+<p><strong>操作指令</strong></p>
+<p>可以點聊天欄出現的選單，或直接打指令 <code>/trigger jibp.pet set 數字</code>，例如 <code>/trigger jibp.pet set 3</code>：</p>
+<div class="table"><table><thead><tr><th>數字</th><th>做什麼</th></tr></thead><tbody><tr><td>1</td><td>坐下／跟上</td></tr><tr><td>2</td><td>收回成 <img class="icon" src="static/img/items/mod/frost_crystal.png" alt="" loading="lazy"> <strong>霜啾冰晶</strong>；拿著冰晶對地面按右鍵就會放出來</td></tr><tr><td>3</td><td>叫回身邊</td></tr><tr><td>4</td><td>用主手拿的命名牌改名（會用掉 1 個命名牌）</td></tr><tr><td>5</td><td>把 5 格內你自己的蛋撿回身上</td></tr></tbody></table></div>
+<p><strong>手機版</strong></p>
+<p>指令、孵化、能力都和電腦版一樣。手機上如果點不到放在地上的蛋，用 <code>/trigger jibp.pet set 5</code> 收回就好。</p></details>
+  
+</article><article class="card" id="ronin" data-cat="boss" data-search="浪人劍客（自製怪物） 在櫻花林、竹林、森林、神社附近出沒的流浪武士（12/9 起白天也會出現），會突刺、放落葉旋風把人彈起來、穿過人衝到背後，也會用格鬥流派的劍術招式。打倒有機會拿到玉鋼碎片和斗笠。 浪人 浪人頭 劍客 武士 斗笠 玉鋼 玉鋼碎片 龍髓 神社 夜晚 白天 怪物 穿風刺 山颪 影渡 羽織">
   <header><h3>浪人劍客（自製怪物）</h3><span class="tag">資料包</span></header>
-  <p class="sum">晚上在櫻花林、竹林、森林、神社附近出沒的流浪武士，會突刺、放落葉旋風把人彈起來、穿過人衝到背後，也會用格鬥流派的劍術招式。打倒有機會拿到玉鋼碎片和斗笠。</p>
+  <p class="sum">在櫻花林、竹林、森林、神社附近出沒的流浪武士（12/9 起白天也會出現），會突刺、放落葉旋風把人彈起來、穿過人衝到背後，也會用格鬥流派的劍術招式。打倒有機會拿到玉鋼碎片和斗笠。</p>
   <p class="bedrock part">手機版：部分（手機上是穿布甲的屍殼，招式和掉落一樣；看不到 12/9 的新外型）</p>
-  <details><summary>怎麼玩</summary><p>浪人劍客是伺服器自製的夜間敵對怪物，分普通浪人（60 血）與少見的浪人頭（120 血、金色名字、招式較多）。<strong>牠不是 Boss</strong>，沒有血條，比較像強一點的一般怪。</p>
-<p><strong>出沒規則</strong> 晚上在櫻花林、竹林、森林、針葉林、草甸的露天處，殭屍或屍殼有機率變成浪人；神社和荒廢神殿附近機率較高，和風村莊和有村民處不會出現。全服同時最多 8 隻、每人附近最多 2 隻，天亮後附近沒人就會消失。神社裡的浪人頭會低頭靜立，走近 10 格內或打牠會起身說話開打。</p>
+  <details><summary>怎麼玩</summary><p>浪人劍客是伺服器自製的敵對怪物，分普通浪人（60 血）與少見的浪人頭（120 血、金色名字、招式較多）。<strong>牠不是 Boss</strong>，沒有血條，比較像強一點的一般怪。</p>
+<p><strong>出沒規則</strong></p>
+<ul><li><strong>晚上</strong>：在櫻花林、竹林、森林、針葉林、草甸的露天處，殭屍或屍殼有機率變成浪人；神社和荒廢神殿附近機率較高。</li><li><strong>白天（12/9 起）</strong>：一般浪人白天也會出現。你在櫻花林、竹林露天處時，每 20～40 秒抽一次 15%（其他森林類 8%，都是預設值），中了就在你 24～48 格外的露天地面冒出一隻。大約在櫻花林走 3～4 分鐘會遇到一隻。</li><li><strong>浪人頭和神社的夜間決鬥只在晚上</strong>。神社裡的浪人頭會跪坐等人，走近 10 格內或打牠會起身說話開打。</li><li>和風村莊裡、48 格內有村民的地方不會出現。全服同時最多 8 隻、每人附近最多 2 隻。</li><li><strong>什麼時候消失</strong>：一般浪人天亮不會消失，改成 64 格內 2 分鐘沒有玩家時冒煙離開（不掉東西）；浪人頭照舊天亮後附近沒人就消失。</li></ul>
 <p><strong>戰鬥與招式</strong> 看到飛來的箭會出招擋掉。浪人會用格鬥流派劍術（斬擊、衝刺、三連斬、跳躍、疾走連斬），劍術流派玩家在 15 格內看牠出招有機會學會（和劍士怪一樣）。穿風刺打中任何東西會累積風勢，最多 2 層，身邊繞淡綠色粒子，2 層時很明顯。</p>
 <div class="table"><table><thead><tr><th>招式</th><th>怎麼看出來</th><th>怎麼躲</th></tr></thead><tbody><tr><td>穿風刺</td><td>收刀腰間、地上白細線，約 0.5 秒後往前直線突刺 4.5 格</td><td>往旁邊走</td></tr><tr><td>山颪</td><td>2 層風勢舉刀捲落葉，地上長 9 寬 2 格綠框，約 0.8 秒後沿框推落葉旋風，打中往上彈</td><td>離開綠框，或躲一格高矮牆後</td></tr><tr><td>影渡</td><td>壓低身體、腳下黑煙約 0.3 秒，穿過目標衝背後留黑色殘影</td><td>不會穿牆；同一人被穿後 8 秒內不會再被穿（有小鈴聲）</td></tr><tr><td>渡環斬（浪人頭）</td><td>影渡落地後地上白圈，約 0.2 秒後砍周圍 3 格</td><td>看到白圈就往外退</td></tr></tbody></table></div>
 <p><strong>掉落物（須玩家打死）</strong></p>
@@ -287,12 +325,31 @@
 <ul><li>電腦版看到的浪人不再是殭屍身形，而是真正的人形武士：寬袖著物、袴、斗笠、腰間掛刀鞘。一般浪人有靛藍、灰、苔綠三種配色；<strong>浪人頭披紅色羽織</strong>，背後有白色家紋，夜裡很好認。</li><li>有自己的待機、走路和出招動作，出招前看動作就知道要躲：穿風刺先壓低身體、把刀收到腰側；山颪雙手把刀高舉過頭；影渡蹲低、擺出拔刀架式；渡環斬把刀平舉轉一圈。原本的粒子和聲音提示都還在。</li><li>被打中時整隻會閃紅一下，倒下時跪地、刀插在地上，然後慢慢消失。</li><li>神社裡的浪人頭會<strong>跪坐</strong>等人，走近或打牠才起身拔刀。</li><li>招式、血量、出沒規則、掉落都沒變，只換外觀和動作。</li></ul>
 <p><strong>手機版</strong> 手機看不到新外型，看到的還是穿布甲的屍殼戴斗笠，動作是殭屍的；招式的粒子、聲音、出招前停頓都一樣，照著躲就好。神社的浪人頭在手機上是低頭站著。</p></details>
   
+</article><article class="card" id="fishman" data-cat="boss" data-search="礁牙魚人（自製 boss） 溫暖海域、海底遺跡、船骸和夜晚海灘偶爾出現的魚人小頭目，拿骨製魚叉突刺，還會丟魚叫巨鯊從地底竄出來。 boss 魚人 礁牙 海洋 暖海 海灘 船骸 海底遺跡 巨鯊 鯊魚 魚叉 三叉戟 礁牙魚叉 鯊吻 自製">
+  <header><h3>礁牙魚人（自製 Boss）</h3><span class="tag">資料包</span></header>
+  <p class="sum">溫暖海域、海底遺跡、船骸和夜晚海灘偶爾出現的魚人小頭目，拿骨製魚叉突刺，還會丟魚叫巨鯊從地底竄出來。</p>
+  <p class="bedrock part">手機版：部分（手機看不到新外型和巨鯊模型，招式提示和掉落一樣）</p>
+  <details><summary>怎麼玩</summary><p>打法請看「<a href="bosses.html#礁牙魚人">Boss 攻略：礁牙魚人</a>」。只有玩家打倒才會掉東西，<strong>不掉首領魂晶</strong>。</p>
+<p><strong>專屬武器：<img class="icon" src="static/img/items/mod/reef_harpoon.png" alt="" loading="lazy"> 礁牙魚叉</strong>（20% 掉落）</p>
+<ul><li>數值和原版三叉戟一樣（近戰 9、攻速 1.1、丟出去 8），可以丟，也能上三叉戟的附魔。掉落時帶隨機附魔（相當於 20 級附魔台）。</li><li>特效「<strong>鯊吻</strong>」：拿著它<strong>近戰</strong>打中生物時，有一隻小鯊魚從對方腳下咬一口，多 3 點傷害並緩速 1.5 秒；每 6 秒最多一次。丟出去打中不會觸發。</li></ul>
+<p>另外掉海磷碎片 3～6、海晶砂粒 2～4、生鱈魚 2～4，35% 掉鸚鵡螺殼，經驗 60。</p>
+<p><strong>巨鯊的外觀</strong>借用 Blue Depths（深海生物）的鯊魚模型，所以電腦版要接受 Blue Depths 的資源包才看得到；手機版看不到巨鯊和魚人的新外型，只看得到粒子、聲音和提示文字，照著躲就好。</p></details>
+  
 </article><article class="card" id="amethyst-golem" data-cat="boss" data-search="紫水晶魔像 地底的「紫水晶礦坑」裡守著一隻紫水晶魔像，走近就會醒來，會揮拳也會從你腳下長出紫水晶。 紫水晶 魔像 傀儡 礦坑 golem">
   <header><h3>紫水晶魔像</h3><span class="tag">資料包</span></header>
   <p class="sum">地底的「紫水晶礦坑」裡守著一隻紫水晶魔像，走近就會醒來，會揮拳也會從你腳下長出紫水晶。</p>
   <p class="bedrock part">手機版：部分（手機上外觀是原版生物）</p>
   <details><summary>怎麼玩</summary><ul><li><strong>在哪</strong>：紫水晶礦坑是埋在地底的結構，出現在會生成廢棄礦坑的地方。靠近到 20 格內魔像就會出現。</li><li><strong>招式</strong>：近距離揮拳（很痛）；你站在地上 2～16 格遠時，會蓄力在你腳下長出紫水晶簇，記得一直移動。</li><li><strong>掉落</strong>：紫水晶陶片（目前只是收藏品）。</li><li>礦坑的木桶裡有機會找到<strong>紫水晶法杖</strong>：主手拿法杖、副手拿紫水晶碎片，按住右鍵蓄力，就能在瞄準的目標腳下長出紫水晶。</li></ul></details>
   <p class="more"><a href="https://modrinth.com/datapack/amethyst-golem" target="_blank" rel="noopener">官方頁面 ↗</a></p>
+</article><article class="card" id="icebird" data-cat="boss" data-search="霜翎鷲（自製 boss） 住在雪山頂的大型冰鳥 boss，會射慢速冰球、俯衝咬人，倒下時會先變成冰蛋，10 秒內打不破就會復活。打倒有機會拿到冰羽弓和寵物蛋。 boss 冰鳥 霜翎鷲 雪山 冰封山峰 尖峭山峰 冰蛋 冰羽弓 霜啾 寵物 幻翼膜 魂晶 首領魂晶 龍髓 自製">
+  <header><h3>霜翎鷲（自製 Boss）</h3><span class="tag">資料包</span></header>
+  <p class="sum">住在雪山頂的大型冰鳥 Boss，會射慢速冰球、俯衝咬人，倒下時會先變成冰蛋，10 秒內打不破就會復活。打倒有機會拿到冰羽弓和寵物蛋。</p>
+  <p class="bedrock part">手機版：部分（手機上是放大的惱鬼，外觀還沒實測；招式提示和掉落一樣）</p>
+  <details><summary>怎麼玩</summary><p>打法請看「<a href="bosses.html#霜翎鷲">Boss 攻略：霜翎鷲</a>」。只有玩家打倒才會掉東西，掉在地上一份大家分。</p>
+<p><strong>專屬武器：<img class="icon" src="static/img/items/mod/frost_bow.png" alt="" loading="lazy"> 冰羽弓</strong>（20% 掉落）</p>
+<ul><li>固定附魔：<strong>無限、力量 III、耐久 II</strong>。</li><li>特效：用無限射出的箭（撿不回來的那種）打中時，對方緩速 I 1.5 秒。</li></ul>
+<p>另外掉藍冰 1～3、幻翼膜 2～4、綠寶石 2～5、<img class="icon" src="static/img/items/mod/soul.png" alt="" loading="lazy"> 首領魂晶 3 個（<a href="#longsui">龍髓</a>的材料），經驗 60；<strong>12% 掉寵物蛋「霜啾蛋」</strong>，孵法看<a href="#frostchirp">寵物：霜啾</a>。</p></details>
+  
 </article><article class="card" id="blue-depths" data-cat="boss" data-search="深海生物（blue depths） 海洋和河流多了 12 種新生物：鮪魚、鱘魚、箱形水母、大白鯊、虎鯨、鱷魚、電鰻……還有一隻要自己召喚的深海頭目「無名深淵」。 深海 鯊魚 鱷魚 水母 虎鯨 blue depths 海洋 河流">
   <header><h3>深海生物（Blue Depths）</h3><span class="tag">資料包</span></header>
   <p class="sum">海洋和河流多了 12 種新生物：鮪魚、鱘魚、箱形水母、大白鯊、虎鯨、鱷魚、電鰻……還有一隻要自己召喚的深海頭目「無名深淵」。</p>
@@ -346,7 +403,7 @@
 <h4 id="孵鴕鳥蛋">孵鴕鳥蛋</h4>
 <ul><li>放蛋方式：拿著鴕鳥蛋對乾草捆按右鍵，就能把蛋放到乾草捆上（一個乾草捆只放一顆）。</li><li>孵化時間：附近有玩家時才會計時，大約 10 分鐘會孵出一隻小鴕鳥，孵蛋期間會冒出粒子。</li><li>畜牧經驗：孵化給的畜牧經驗跟繁殖一樣，會算給當初放蛋的人。</li><li>拿回蛋：想把蛋收回來，只要空手對著蛋按右鍵，或打掉底下的乾草捆，蛋就會還給你。</li><li>附近太多隻時：如果附近的鴕鳥太多，蛋會晚一點才孵出來。</li><li>也能拿來吃或做菜：鴕鳥蛋可以直接吃（回 2 格飢餓），在<a class="xl" href="recipes.html#card-烹飪鍋" data-card="card-烹飪鍋">烹飪鍋</a>裡也可以當作任何需要蛋的材料。</li></ul>
 <h4 id="共通規則">共通規則</h4>
-<ul><li><strong>會不會消失</strong>：繁殖、拴繩、馴服或上鞍的會永久留著；野生的 128 格內沒玩家就會消失。</li><li><strong>畜牧經驗</strong>：父母都是同種新動物才給（大象、長頸鹿 15；駝鹿、河馬 12；斑馬、山豬、鹿、袋鼠、雪豹 10；鴕鳥、浣熊、貘 8，孵蛋也是 8；企鵝、刺蝟 6；鱷魚不能繁殖），否則照原版給；跟原版同種混配會生出普通幼崽。</li><li><strong>打頭</strong>：大象、駝鹿、鱷魚的頭也打得到（不用只打身體）。</li><li><strong>雙版外觀</strong>：Java 版是專屬 3D 模型；手機（基岩版）看到的是放大原版動物（大象是大駱駝、斑馬是馬、長頸鹿是大羊駝、山豬是大一點的豬、鴕鳥是大雞、鹿和駝鹿是牛、袋鼠是大兔子、企鵝是雞、雪豹是大山貓、刺蝟是小犰狳、浣熊是狐狸、貘和河馬是大一點的豬、鱷魚是大青蛙），名字一樣顯示中文。</li></ul></details>
+<ul><li><strong>會不會消失</strong>：繁殖、拴繩、馴服或上鞍的會永久留著；野生的 128 格內沒玩家就會消失。</li><li><strong>畜牧經驗</strong>：父母都是同種新動物才給（大象、長頸鹿 15；駝鹿、河馬 12；斑馬、山豬、鹿、袋鼠、雪豹 10；鴕鳥、浣熊、貘 8，孵蛋也是 8；企鵝、刺蝟 6；鱷魚不能繁殖），否則照原版給；跟原版同種混配會生出普通幼崽。</li><li><strong>打頭</strong>：大象、駝鹿、鱷魚的頭也打得到（不用只打身體）。</li><li><strong>叫聲（12/9 起）</strong>：山豬、河馬、貘、鱷魚、鹿、駝鹿、鴕鳥、企鵝、大象、雪豹有自己的叫聲、受傷聲、死亡聲（以前是豬叫、牛叫、雞叫）。電腦版打開「隱藏式字幕」會看到「大象：象鳴」「雪豹：低吼」這類中文字幕，做法見 <a href="bosses.html#叫聲和中文字幕">Boss 攻略：叫聲和中文字幕</a>；手機版聽得到聲音，但沒有字幕。</li><li><strong>雙版外觀</strong>：Java 版是專屬 3D 模型；手機（基岩版）看到的是放大原版動物（大象是大駱駝、斑馬是馬、長頸鹿是大羊駝、山豬是大一點的豬、鴕鳥是大雞、鹿和駝鹿是牛、袋鼠是大兔子、企鵝是雞、雪豹是大山貓、刺蝟是小犰狳、浣熊是狐狸、貘和河馬是大一點的豬、鱷魚是大青蛙），名字一樣顯示中文。</li></ul></details>
   
 </article><article class="card" id="structures" data-cat="explore" data-search="新建築（地牢、酒館、村莊、遺跡） 世界裡多了幾百種原版風格的建築：各地風格的酒館、了望塔、地牢、維京村、瑞士村、石陣、挑戰塔、廢墟……出門探險更有得逛。 建築 地牢 酒館 村莊 遺跡 塔 探索">
   <header><h3>新建築（地牢、酒館、村莊、遺跡）</h3><span class="tag">資料包</span></header>
@@ -362,7 +419,7 @@
   <p class="bedrock ok">手機版：可以（都是原版方塊）</p>
   <details><summary>怎麼玩</summary><div class="table"><table><thead><tr><th>建築</th><th>在哪裡</th><th>稀有度</th></tr></thead><tbody><tr><td>日式街道、茶屋、櫻花橋、樹屋、水晶洞</td><td>櫻花林</td><td>常見</td></tr><tr><td>櫻花神社</td><td>櫻花林</td><td>常見</td></tr><tr><td>森林神社</td><td>森林</td><td>少見</td></tr><tr><td>日式寺廟</td><td>平原</td><td>很少見</td></tr><tr><td>日本城</td><td>櫻花林</td><td>非常少見</td></tr></tbody></table></div>
 <p>兩種神社是召喚 Boss「玉藻前」的地方，詳見 <a href="bosses.html#玉藻前">Boss 攻略</a>。</p>
-<p>晚上神社和荒廢神殿附近比較容易遇到<a href="#ronin">浪人劍客</a>，神社裡還可能有跪坐等人的浪人頭；和風村莊裡和有村民的地方不會出現。</p></details>
+<p>神社和荒廢神殿附近比較容易遇到<a href="#ronin">浪人劍客</a>（白天也會出現），晚上神社裡還可能有跪坐等人的浪人頭；和風村莊裡和有村民的地方不會出現。</p></details>
   
 </article><article class="card" id="oldmap" data-cat="explore" data-search="舊地圖的建築 以前舊地圖的建築已經搬到這個世界來了，探索時說不定會遇到熟悉的地方。 ">
   <header><h3>舊地圖的建築</h3><span class="tag">伺服器</span></header>
@@ -406,7 +463,7 @@
   <details><summary>怎麼玩</summary><ul><li>按 <code>L</code> 打開成就畫面（Java 版）。</li><li>完成成就的訊息只有你自己看得到，不會洗聊天室。</li><li>獎勵大多是經驗（50～1000 點），部分會給青金石、鐵錠、綠寶石等物品。</li></ul></details>
   <p class="more"><a href="https://modrinth.com/datapack/blazeandcaves-advancements-pack" target="_blank" rel="noopener">官方頁面 ↗</a></p>
 </article></div></section><section class="cat" data-cat="join"><h2 id="join">連線與相容</h2><div class="cards"><article class="card" id="geyser" data-cat="join" data-search="手機版也能玩 手機、平板、switch、xbox 的基岩版也能連進來，跟 java 版玩家一起玩。 手機 基岩版 bedrock geyser">
-  <header><h3>手機版也能玩</h3><span class="tag">插件</span><span class="ver">v2.12.1-SNAPSHOT</span></header>
+  <header><h3>手機版也能玩</h3><span class="tag">插件</span><span class="ver">v2.12.2-SNAPSHOT</span></header>
   <p class="sum">手機、平板、Switch、Xbox 的基岩版也能連進來，跟 Java 版玩家一起玩。</p>
   <p class="bedrock part">手機版：就是給手機版用的</p>
   <details><summary>怎麼玩</summary><p>連線方式和帳號連結請看「<a href="join.html">加入教學</a>」。手機版看不到的東西請看「<a href="resourcepacks.html">資源包與手機版</a>」。</p></details>
@@ -419,7 +476,7 @@
   
 </article></div></section><p id="empty" class="empty" hidden>找不到符合的項目，換個關鍵字試試。</p>
 </main>
-<aside class="toc" id="toc" aria-label="本頁目錄"><div class="toc-head"><strong>本頁目錄</strong><button type="button" class="toc-close" aria-label="關閉目錄">×</button></div><nav><a href="#life" class="l2">生活便利</a><a href="#essentials" class="l3">常用指令（Essentials）</a><a href="#veinminer" class="l3">連鎖挖礦、連鎖砍樹</a><a href="#chestsort" class="l3">箱子一鍵整理</a><a href="#graves" class="l3">死亡墳墓</a><a href="#harvestmaster" class="l3">右鍵收成</a><a href="#openshulk" class="l3">界伏盒直接開</a><a href="#doubledoors" class="l3">雙開門一起開</a><a href="#armorstand" class="l3">盔甲座擺姿勢</a><a href="#bonsai" class="l3">盆栽</a><a href="#jei" class="l3">JEI 一鍵擺材料</a><a href="#enderman" class="l3">終界使者不搬方塊</a><a href="#leafdecay" class="l3">樹葉快速掉落</a><a href="#letmedespawn" class="l3">撿了東西的怪也會消失</a><a href="#imageframe" class="l3">圖片掛牆</a><a href="#earth-animals" class="l3">動物新花色（Earth Animals）</a><a href="#wafu" class="l3">和風建材（榻榻米、障子、紙門）</a><a href="#builder" class="l3">建築機器人（/bb）</a><a href="#skills" class="l2">技能與戰鬥</a><a href="#auraskills" class="l3">AuraSkills 技能系統</a><a href="#pepeforge" class="l3">PepeForge 特殊武器</a><a href="#fighting-styles" class="l3">格鬥流派（拳法、劍術）</a><a href="#ninja" class="l3">忍者動作</a><a href="#muramasa" class="l3">妖刀村正</a><a href="#blossom-blade" class="l3">櫻花林的台座之劍</a><a href="#boss" class="l2">Boss 與怪物</a><a href="#longsui" class="l3">龍髓防具（自製頂級防具）</a><a href="#random-bosses" class="l3">隨機 Boss</a><a href="#moar-bosses" class="l3">元素首領（WASD Moar Bosses）</a><a href="#ender-dragon" class="l3">強化終界龍</a><a href="#bloodaxe" class="l3">血斧統領（自製 Boss）</a><a href="#tamamo" class="l3">玉藻前（自製 Boss）</a><a href="#ronin" class="l3">浪人劍客（自製怪物）</a><a href="#amethyst-golem" class="l3">紫水晶魔像</a><a href="#blue-depths" class="l3">深海生物（Blue Depths）</a><a href="#food" class="l2">料理與釣魚</a><a href="#fishing" class="l3">釣魚擴充（Fishing Expansion）</a><a href="#crop-kettle" class="l3">料理系統（Crop &amp; Kettle）</a><a href="#martini" class="l3">更多燒煉配方（Martini&#x27;s）</a><a href="#prismacraft" class="l3">海洋遺跡與螃蟹（PrismaCraft）</a><a href="#explore" class="l2">探索與建築</a><a href="#wild-animals" class="l3">野生動物（15 種：山豬、大象、鴕鳥、河馬、鱷魚等）</a><a href="#structures" class="l3">新建築（地牢、酒館、村莊、遺跡）</a><a href="#japanese" class="l3">日式建築</a><a href="#oldmap" class="l3">舊地圖的建築</a><a href="#myriad" class="l3">新生物與新遺跡（Myriad）</a><a href="#achieve" class="l2">成就與紀錄</a><a href="#tab" class="l3">Tab 玩家列表</a><a href="#leaderboard" class="l3">排行榜統計</a><a href="#music" class="l3">自製唱片「彥霖歌劇」</a><a href="#bacap" class="l3">上千個新成就（BACAP）</a><a href="#join" class="l2">連線與相容</a><a href="#geyser" class="l3">手機版也能玩</a><a href="#viaversion" class="l3">其他 Java 版本也能連</a></nav></aside><div class="toc-shade" hidden></div><button type="button" class="toc-btn" aria-controls="toc" aria-expanded="false">☰ 本頁目錄</button>
+<aside class="toc" id="toc" aria-label="本頁目錄"><div class="toc-head"><strong>本頁目錄</strong><button type="button" class="toc-close" aria-label="關閉目錄">×</button></div><nav><a href="#life" class="l2">生活便利</a><a href="#essentials" class="l3">常用指令（Essentials）</a><a href="#veinminer" class="l3">連鎖挖礦、連鎖砍樹</a><a href="#chestsort" class="l3">箱子一鍵整理</a><a href="#graves" class="l3">死亡墳墓</a><a href="#harvestmaster" class="l3">右鍵收成</a><a href="#openshulk" class="l3">界伏盒直接開</a><a href="#doubledoors" class="l3">雙開門一起開</a><a href="#armorstand" class="l3">盔甲座擺姿勢</a><a href="#bonsai" class="l3">盆栽</a><a href="#jei" class="l3">JEI 一鍵擺材料</a><a href="#enderman" class="l3">終界使者不搬方塊</a><a href="#leafdecay" class="l3">樹葉快速掉落</a><a href="#letmedespawn" class="l3">撿了東西的怪也會消失</a><a href="#imageframe" class="l3">圖片掛牆</a><a href="#earth-animals" class="l3">動物新花色（Earth Animals）</a><a href="#wafu" class="l3">和風建材（榻榻米、障子、紙門）</a><a href="#builder" class="l3">建築機器人（/bb）</a><a href="#skills" class="l2">技能與戰鬥</a><a href="#auraskills" class="l3">AuraSkills 技能系統</a><a href="#pepeforge" class="l3">PepeForge 特殊武器</a><a href="#fighting-styles" class="l3">格鬥流派（拳法、劍術）</a><a href="#ninja" class="l3">忍者動作</a><a href="#muramasa" class="l3">妖刀村正</a><a href="#blossom-blade" class="l3">櫻花林的台座之劍</a><a href="#boss" class="l2">Boss 與怪物</a><a href="#longsui" class="l3">龍髓防具（自製頂級防具）</a><a href="#random-bosses" class="l3">隨機 Boss</a><a href="#moar-bosses" class="l3">元素首領（WASD Moar Bosses）</a><a href="#ender-dragon" class="l3">強化終界龍</a><a href="#bloodaxe" class="l3">血斧統領（自製 Boss）</a><a href="#tamamo" class="l3">玉藻前（自製 Boss）</a><a href="#troll" class="l3">凍牙巨魔（自製 Boss）</a><a href="#frostchirp" class="l3">寵物：霜啾</a><a href="#ronin" class="l3">浪人劍客（自製怪物）</a><a href="#fishman" class="l3">礁牙魚人（自製 Boss）</a><a href="#amethyst-golem" class="l3">紫水晶魔像</a><a href="#icebird" class="l3">霜翎鷲（自製 Boss）</a><a href="#blue-depths" class="l3">深海生物（Blue Depths）</a><a href="#food" class="l2">料理與釣魚</a><a href="#fishing" class="l3">釣魚擴充（Fishing Expansion）</a><a href="#crop-kettle" class="l3">料理系統（Crop &amp; Kettle）</a><a href="#martini" class="l3">更多燒煉配方（Martini&#x27;s）</a><a href="#prismacraft" class="l3">海洋遺跡與螃蟹（PrismaCraft）</a><a href="#explore" class="l2">探索與建築</a><a href="#wild-animals" class="l3">野生動物（15 種：山豬、大象、鴕鳥、河馬、鱷魚等）</a><a href="#structures" class="l3">新建築（地牢、酒館、村莊、遺跡）</a><a href="#japanese" class="l3">日式建築</a><a href="#oldmap" class="l3">舊地圖的建築</a><a href="#myriad" class="l3">新生物與新遺跡（Myriad）</a><a href="#achieve" class="l2">成就與紀錄</a><a href="#tab" class="l3">Tab 玩家列表</a><a href="#leaderboard" class="l3">排行榜統計</a><a href="#music" class="l3">自製唱片「彥霖歌劇」</a><a href="#bacap" class="l3">上千個新成就（BACAP）</a><a href="#join" class="l2">連線與相容</a><a href="#geyser" class="l3">手機版也能玩</a><a href="#viaversion" class="l3">其他 Java 版本也能連</a></nav></aside><div class="toc-shade" hidden></div><button type="button" class="toc-btn" aria-controls="toc" aria-expanded="false">☰ 本頁目錄</button>
 </div>
 <footer class="foot">
   <p>賈馬士柳 Minecraft 朋友服・伺服器位址 <code>jamseliu-mc.duckdns.org</code>・Java 版 26.3</p>
