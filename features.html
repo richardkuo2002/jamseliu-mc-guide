@@ -130,7 +130,7 @@
 <p><strong>提醒</strong></p>
 <ul><li>Jade 看榻榻米、障子牆板、緣側、紙門牆板，會顯示「棕色蘑菇方塊」，這是正常的。</li><li>手機（基岩版）玩家看到的是原本的方塊，但一樣能放、能挖、能開門。</li></ul></details>
   
-</article><article class="card" id="builder" data-cat="life" data-search="建築機器人（/bb） 挑一張藍圖、準備好材料，戴工地帽的工人就會一格一格幫你蓋房子。可以先看整棟的假方塊預覽，也可以讓工人先挖掉擋路的石頭、泥土再蓋。 建築 機器人 蓋房子 藍圖 工地 工地箱 工地樁 bb 和風 宅邸 自動建造 預覽 假方塊 分層 挖地底 整地 清除 地下室 preview clear">
+</article><article class="card" id="builder" data-cat="life" data-search="建築機器人（/bb） 挑一張藍圖、準備好材料，戴工地帽的工人就會一格一格幫你蓋房子。可以先看整棟的假方塊預覽，也可以讓工人先挖掉擋路的石頭、泥土再蓋。 建築 機器人 蓋房子 藍圖 工地 工地箱 工地樁 bb 和風 宅邸 自動建造 預覽 假方塊 分層 挖地底 整地 清除 地下室 preview clear 上傳 upload litematic schem litematica 自己的藍圖">
   <header><h3>建築機器人（/bb）</h3><span class="tag">插件</span><span class="ver">v1.2.0</span></header>
   <p class="sum">挑一張藍圖、準備好材料，戴工地帽的工人就會一格一格幫你蓋房子。可以先看整棟的假方塊預覽，也可以讓工人先挖掉擋路的石頭、泥土再蓋。</p>
   <p class="bedrock ok">手機版：可以（選單是箱子介面；工人揮手的動作、假方塊預覽在手機上還沒有人實測過）</p>
@@ -150,7 +150,11 @@
 <ul><li>每人同時只能有 <strong>1 個</strong>工地；全服同時最多 <strong>2 個</strong>工地在蓋，多的會排隊。</li><li>只有工地主人能暫停、取消、調整。</li><li>伺服器變卡時，工人會自動放慢或暫停。</li></ul>
 <p><strong>藍圖</strong></p>
 <p>目前有 14 張，都是伺服器上已經有的和風建築，大部分分成「原版方塊」和「和風方塊（榻榻米、障子、紙門）」兩種版本：和風宅邸，以及和風島西區的太鼓橋、稻荷社與千本鳥居、水田菜園、茶室、望樓、馬場與弓道場、道場。和風方塊怎麼做看<a href="#wafu">和風建材</a>。</p>
-<p><strong>指令</strong>：<code>/bb</code> 主選單（所有功能都能從這裡按）、<code>/bb list</code> 列出藍圖、<code>/bb status</code> 看工地進度、<code>/bb check</code> 檢查場地、<code>/bb confirm</code> 確認位置、<code>/bb pause</code>／<code>/bb resume</code> 暫停、繼續、<code>/bb cancel</code> 取消（要再打一次確認）、<code>/bb preview …</code> 預覽、<code>/bb clear on|off</code> 清除開關。</p></details>
+<p><strong>上傳自己的藍圖</strong></p>
+<p>用 Litematica 或 WorldEdit 存下來的藍圖可以傳上來讓工人蓋，手機和電腦都能傳。</p>
+<ol><li>在遊戲裡打 <code>/bb upload</code>，或在 <code>/bb</code> 主選單按「上傳藍圖」。</li><li>你會拿到一個<strong>上傳碼</strong>和上傳頁的網址。電腦版直接點聊天欄的網址；手機版聊天欄的網址不能點，會另外給你一本書，照書上的網址和上傳碼在瀏覽器輸入。</li><li>在上傳頁選檔案（<code>.litematic</code> 或 <code>.schem</code>），填名稱（最多 20 個字）和說明（最多 60 個字），按上傳。</li><li>看到「上傳成功」後回遊戲打 <code>/bb</code>，藍圖會在「我的藍圖」分頁，用法和內建藍圖一樣。</li></ol>
+<ul><li>上傳碼 <strong>10 分鐘內有效、只能用一次</strong>，過期或用過就再打一次 <code>/bb upload</code>。</li><li>Litematica 的藍圖檔在電腦的 <code>.minecraft/schematics/</code> 資料夾裡。</li><li><strong>上限</strong>：每人最多 5 張；單一檔案 2 MB 以內；要蓋的方塊 5 萬格以內、外框體積 100 萬格以內（太大請拆成幾塊分開傳）；每人每天最多傳 10 次。</li><li>上傳的藍圖預設<strong>只有你自己看得到</strong>。在「我的藍圖」按「分享給全服」，就會出現在「玩家作品」分頁，別人也能拿來蓋（材料由蓋的人自己出）。</li><li>不要的藍圖在「我的藍圖」按「刪除」；正在蓋的工地用到的藍圖要先取消或蓋完才能刪。</li></ul>
+<p><strong>指令</strong>：<code>/bb</code> 主選單（所有功能都能從這裡按）、<code>/bb list</code> 列出藍圖、<code>/bb upload</code> 上傳自己的藍圖、<code>/bb status</code> 看工地進度、<code>/bb check</code> 檢查場地、<code>/bb confirm</code> 確認位置、<code>/bb pause</code>／<code>/bb resume</code> 暫停、繼續、<code>/bb cancel</code> 取消（要再打一次確認）、<code>/bb preview …</code> 預覽、<code>/bb clear on|off</code> 清除開關。</p></details>
   
 </article></div></section><section class="cat" data-cat="skills"><h2 id="skills">技能與戰鬥</h2><div class="cards"><article class="card" id="auraskills" data-cat="skills" data-search="auraskills 技能系統 挖礦、砍樹、種田、養動物、打怪都會累積經驗，技能升級後屬性變強，還能放法力技能。輸入 `/skills` 打開選單。 技能 法力 等級 skills mana 畜牧 繁殖 馴服">
   <header><h3>AuraSkills 技能系統</h3><span class="tag">插件</span><span class="ver">v2.4.0</span></header>
